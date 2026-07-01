@@ -1,0 +1,37 @@
+spring:
+  profiles:
+    active: dev
+  sql:
+    init:
+      schema-locations: classpath:sql/start.sql
+      mode: always
+  main:
+    allow-circular-references: true
+    banner-mode: console
+#  profiles:
+#    include: upload-dev,druid-dev,auth-dev,log-dev,cache-dev,common-dev,global-context,url-context,date-context
+  web:
+    resources:
+      add-mappings: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/blog-server?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull&useSSL=true&allowMultiQueries=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+  mvc:
+    path match:
+
+      matching-strategy: ant_path_matcher
+#  config:
+#    additional-location: file:./app-conf/
+server:
+  port: 8080
+mybatis-plus:
+  global-config:
+    banner: false
+
+

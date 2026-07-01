@@ -13,6 +13,7 @@ import java.util.Date;
 public class WmsServerApplication {
 
     public static void main(String[] args) {
+
         SpringApplication.run(WmsServerApplication.class, args);
         System.out.println("=========================================================");
         System.out.println("=========================================================");
