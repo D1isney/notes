@@ -1,0 +1,22 @@
+spring:
+  main:
+    allow-circular-references: true
+  profiles:
+    include: upload-dev,druid-dev,auth-dev,log-dev,cache-dev,common-dev,global-context
+  web:
+    resources:
+      add-mappings: true
+  datasource:
+    url: jdbc:mysql:///uni_app_supply_chain?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull&useSSL=true&allowMultiQueries=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+  mvc:
+    path match:
+      matching-strategy: ant_path_matcher
+server:
+  port: 80

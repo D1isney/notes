@@ -1,0 +1,51 @@
+# JWT 配置
+com.po.jwt:
+  # token前缀，方便识别，可以任意设置
+  prefix: ""
+  # 是否允许同一账号多地同时登录 （为 true 时允许一起登录, 为 false 时新登录挤掉旧登录）
+  open-concurrent: true
+  # JWT 秘钥 (任意字符串即可)
+  jwt-secret-key: SecretKey012345678901234567890123456789012345678901234567890123456789
+  # JWT 有效期(单位：秒)（-1表示永不过期） 这里默认三天有效期
+  timeout: 259200
+  # 白名单列表
+  ignore-urls:
+    - /websocket/**
+  header: Authorization
+
+# 安全配置
+com.po.security:
+  # 密码加密方式 (详细请看 enums/PasswordEncoderTypeEnum)
+  encoder-key: bcrypt
+  # 权限类型 (详细请看 enums/AuthorityTypeEnum)
+  authority-type: USER
+  # 白名单列表
+  ignore-urls:
+    - /
+    - /v3/api-docs/**
+    - /doc.html
+    - /swagger-resources/**
+    - /webjars/**
+    - /doc.html
+    - /swagger-ui/**
+    - /swagger-ui.html
+    - /ws/**
+    - /favicon.ico
+    - /auth/login
+    - /auth/getCaptcha
+    - /auth/getPhoneCaptcha/**
+    - /*.html
+    - /index.html
+    - /favicon.ico
+    - /*.css
+    - /*.js
+    - /css/*.css
+    - /js/*.js
+    - /img/**
+    - /fonts/**
+  enabled-verify-code: false
+  captcha-type: math
+# 短信验证码配置
+com.po.sms:
+  # 验证码类型(即不同的厂商，ali，tencent等)
+  type: test

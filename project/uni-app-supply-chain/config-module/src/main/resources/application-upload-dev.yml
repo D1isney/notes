@@ -1,0 +1,21 @@
+# 文件上传配置
+com.po.file:
+    # 文件上传路径( 这里统一用 反斜杠 /  )
+    uploadPath: G:/tempUpload/
+    # 访问路径( 这里统一用 反斜杠 /  )
+    load-path: file:G:/tempUpload/
+    libre:
+      # 是否启动
+      enabled: false
+      # 任务执行超时时间 10分钟
+      task-execution-timeout: 600000
+      # 任务队列超时时间 10分钟
+      task-queue-timeout: 600000
+      # libreoffice安装位置(Linux请使用  / )
+      home: C:\\Program Files\\LibreOffice
+      # 端口号
+      ports: 9000, 9001, 9002, 9003, 9004
+      # 最大任务数
+      max-tasks-pre-process: 100
+
+

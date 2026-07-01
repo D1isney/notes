@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.po.log.repository.mapper.RequestLogMapper">
+
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="requestLogMap" type="com.po.log.domain.entity.RequestLog">
+        <result column="id" property="id"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="module" property="module"/>
+        <result column="title" property="title"/>
+        <result column="business_type" property="businessType"/>
+        <result column="method" property="method"/>
+        <result column="request_controller" property="requestController"/>
+        <result column="request_method" property="requestMethod"/>
+        <result column="operator_name" property="operatorName"/>
+        <result column="request_url" property="requestUrl"/>
+        <result column="operator_ip" property="operatorIp"/>
+        <result column="request_location" property="requestLocation"/>
+        <result column="request_param" property="requestParam"/>
+        <result column="response_result" property="responseResult"/>
+        <result column="request_status" property="requestStatus"/>
+        <result column="error_msg" property="errorMsg"/>
+        <result column="request_time" property="requestTime"/>
+        <result column="cost_time" property="costTime"/>
+        <result column="create_id" property="createId"/>
+        <result column="update_id" property="updateId"/>
+    </resultMap>
+
+    <!-- 通用查询映射结果 Vo) -->
+    <resultMap id="requestLogVoMap" type="com.po.log.domain.vo.RequestLogJoinVO" extends="requestLogMap">
+    </resultMap>
+
+    <sql id="createTimeColumn">`create_time` = #{entity.createTime},</sql>
+    <sql id="updateTimeColumn">`update_time` = #{entity.updateTime},</sql>
+    <sql id="moduleColumn">`module` = #{entity.module},</sql>
+    <sql id="titleColumn">`title` = #{entity.title},</sql>
+    <sql id="businessTypeColumn">`business_type` = #{entity.businessType},</sql>
+    <sql id="methodColumn">`method` = #{entity.method},</sql>
+    <sql id="requestControllerColumn">`request_controller` = #{entity.requestController},</sql>
+    <sql id="requestMethodColumn">`request_method` = #{entity.requestMethod},</sql>
+    <sql id="operatorNameColumn">`operator_name` = #{entity.operatorName},</sql>
+    <sql id="requestUrlColumn">`request_url` = #{entity.requestUrl},</sql>
+    <sql id="operatorIpColumn">`operator_ip` = #{entity.operatorIp},</sql>
+    <sql id="requestLocationColumn">`request_location` = #{entity.requestLocation},</sql>
+    <sql id="requestParamColumn">`request_param` = #{entity.requestParam},</sql>
+    <sql id="responseResultColumn">`response_result` = #{entity.responseResult},</sql>
+    <sql id="requestStatusColumn">`request_status` = #{entity.requestStatus},</sql>
+    <sql id="errorMsgColumn">`error_msg` = #{entity.errorMsg},</sql>
+    <sql id="requestTimeColumn">`request_time` = #{entity.requestTime},</sql>
+    <sql id="costTimeColumn">`cost_time` = #{entity.costTime},</sql>
+    <sql id="createIdColumn">`create_id` = #{entity.createId},</sql>
+    <sql id="updateIdColumn">`update_id` = #{entity.updateId}</sql>
+
+    <sql id="updateColumnNotNull">
+        <set>
+         <if test="entity.createTime != null"><include refid="createTimeColumn"/></if>
+         <if test="entity.updateTime != null"><include refid="updateTimeColumn"/></if>
+         <if test="entity.module != null"><include refid="moduleColumn"/></if>
+         <if test="entity.title != null"><include refid="titleColumn"/></if>
+         <if test="entity.businessType != null"><include refid="businessTypeColumn"/></if>
+         <if test="entity.method != null"><include refid="methodColumn"/></if>
+         <if test="entity.requestController != null"><include refid="requestControllerColumn"/></if>
+         <if test="entity.requestMethod != null"><include refid="requestMethodColumn"/></if>
+         <if test="entity.operatorName != null"><include refid="operatorNameColumn"/></if>
+         <if test="entity.requestUrl != null"><include refid="requestUrlColumn"/></if>
+         <if test="entity.operatorIp != null"><include refid="operatorIpColumn"/></if>
+         <if test="entity.requestLocation != null"><include refid="requestLocationColumn"/></if>
+         <if test="entity.requestParam != null"><include refid="requestParamColumn"/></if>
+         <if test="entity.responseResult != null"><include refid="responseResultColumn"/></if>
+         <if test="entity.requestStatus != null"><include refid="requestStatusColumn"/></if>
+         <if test="entity.errorMsg != null"><include refid="errorMsgColumn"/></if>
+         <if test="entity.requestTime != null"><include refid="requestTimeColumn"/></if>
+         <if test="entity.costTime != null"><include refid="costTimeColumn"/></if>
+         <if test="entity.createId != null"><include refid="createIdColumn"/></if>
+         <if test="entity.updateId != null"><include refid="updateIdColumn"/></if>
+        </set>
+    </sql>
+
+    <sql id="entityColumn">
+       <include refid="createTimeColumn"/>
+       <include refid="updateTimeColumn"/>
+       <include refid="moduleColumn"/>
+       <include refid="titleColumn"/>
+       <include refid="businessTypeColumn"/>
+       <include refid="methodColumn"/>
+       <include refid="requestControllerColumn"/>
+       <include refid="requestMethodColumn"/>
+       <include refid="operatorNameColumn"/>
+       <include refid="requestUrlColumn"/>
+       <include refid="operatorIpColumn"/>
+       <include refid="requestLocationColumn"/>
+       <include refid="requestParamColumn"/>
+       <include refid="responseResultColumn"/>
+       <include refid="requestStatusColumn"/>
+       <include refid="errorMsgColumn"/>
+       <include refid="requestTimeColumn"/>
+       <include refid="costTimeColumn"/>
+       <include refid="createIdColumn"/>
+       <include refid="updateIdColumn"/>
+    </sql>
+    <!-- 通用查询结果列 -->
+    <sql id="queryListColumnBase">
+      t.`id`,
+      t.`create_time`,
+      t.`update_time`,
+       t.`module`,
+       t.`title`,
+       t.`business_type`,
+       t.`method`,
+       t.`request_controller`,
+       t.`request_method`,
+       t.`operator_name`,
+       t.`request_url`,
+       t.`operator_ip`,
+       t.`request_location`,
+       t.`request_param`,
+       t.`response_result`,
+       t.`request_status`,
+       t.`error_msg`,
+       t.`request_time`,
+       t.`cost_time`,
+       t.`create_id`,
+       t.`update_id`
+    </sql>
+    <!-- 通用查询结果列VO -->
+    <sql id="queryListColumn">
+        <include refid="queryListColumnBase"/>,
+
+    </sql>
+    <!-- 条件通用查询列 -->
+    <sql id="queryListWhere">
+        <where>
+            <if test="query.id != null">
+                and t.id = #{query.id}
+            </if>
+            <if test="query.ids != null and query.ids.size > 0">
+                and t.id in
+                <foreach collection="query.ids" item="id" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.createId != null">
+                and t.create_id = #{query.createId}
+            </if>
+            <if test="query.updateId != null">
+                and t.update_id = #{query.updateId}
+            </if>
+            <if test="query.startTime != null">
+                and t.create_time &gt; = #{query.startTime}
+            </if>
+            <if test="query.endTime != null">
+                and t.create_time &lt; #{query.endTime}
+            </if>
+        </where>
+    </sql>
+
+    <sql id="order">
+        <choose>
+            <when test="query.sidx != null and query.sidx.trim() !='' and query.order != null and query.order.trim() !=''">
+                order by ${query.sidx} ${query.order}
+            </when>
+            <otherwise>
+                order by t.id desc
+            </otherwise>
+        </choose>
+    </sql>
+    <sql id="limit">
+        <if test="query.offset != null and query.offset > 0 and query.limit != null and query.limit > 0">
+            limit #{query.offset},#{query.limit}
+        </if>
+    </sql>
+
+
+
+    <update id="updateNotEmpty" parameterType="com.po.domain.entity.RequestLog" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        update `request_log`
+        <include refid="updateColumnNotNull"/>
+        where id = #{entity.id}
+    </update>
+
+
+    <update id="updateBatchNotEmpty" parameterType="java.util.Collection" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        <foreach collection="collection" item="entity" index="index" separator=";">
+            update `request_log`
+            <include refid="updateColumnNotNull"/>
+            where id = #{entity.id}
+        </foreach>
+    </update>
+
+    <update id="updateBatchByIdNotEmpty">
+        update `request_log`
+        <include refid="updateColumnNotNull"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+    <update id="updateBatchById">
+        update `request_log`
+        set
+        <include refid="entityColumn"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+
+    <select id="pageList" resultMap="requestLogVoMap">
+        select
+        <include refid="queryListColumn"/>
+        from `request_log` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+    </select>
+
+    <select id="queryList" parameterType="com.po.log.domain.dto.query.RequestLogQueryDTO" resultMap="requestLogMap">
+        select
+        <include refid="queryListColumnBase"/>
+        from `request_log` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+        <include refid="limit"/>
+    </select>
+
+    <delete id="deleteByCondition" parameterType="com.po.log.domain.dto.query.RequestLogQueryDTO">
+        delete from `request_log`
+        <where>
+            <if test="query.ids != null and query.ids.size > 0">
+                and id in
+                <foreach collection="query.ids" item="id" index="index" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.id != null">
+                and id = #{query.id}
+            </if>
+        </where>
+
+    </delete>
+
+
+
+
+</mapper>

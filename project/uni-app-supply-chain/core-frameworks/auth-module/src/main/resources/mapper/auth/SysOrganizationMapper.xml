@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.po.auth.repository.mapper.SysOrganizationMapper">
+
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="sysOrganizationMap" type="com.po.auth.domain.entity.SysOrganization">
+        <result column="id" property="id"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="name" property="name"/>
+        <result column="code" property="code"/>
+        <result column="parent_id" property="parentId"/>
+        <result column="status" property="status"/>
+        <result column="delete" property="delete"/>
+        <result column="description" property="description"/>
+        <result column="create_id" property="createId"/>
+        <result column="update_id" property="updateId"/>
+
+    </resultMap>
+
+    <!-- 通用查询映射结果 Vo) -->
+    <resultMap id="sysOrganizationVoMap" type="com.po.auth.domain.vo.SysOrganizationJoinVO" extends="sysOrganizationMap">
+        <result column="create_name" property="createName"/>
+        <result column="update_name" property="updateName"/>
+    </resultMap>
+
+    <sql id="createTimeColumn">`create_time` = #{entity.createTime},</sql>
+    <sql id="updateTimeColumn">`update_time` = #{entity.updateTime},</sql>
+    <sql id="nameColumn">`name` = #{entity.name},</sql>
+    <sql id="codeColumn">`code` = #{entity.code},</sql>
+    <sql id="parentIdColumn">`parent_id` = #{entity.parentId},</sql>
+    <sql id="statusColumn">`status` = #{entity.status},</sql>
+    <sql id="deleteColumn">`delete` = #{entity.delete},</sql>
+    <sql id="descriptionColumn">`description` = #{entity.description},</sql>
+    <sql id="createIdColumn">`create_id` = #{entity.createId},</sql>
+    <sql id="updateIdColumn">`update_id` = #{entity.updateId}</sql>
+
+    <sql id="updateColumnNotNull">
+        <set>
+         <if test="entity.createTime != null"><include refid="createTimeColumn"/></if>
+         <if test="entity.updateTime != null"><include refid="updateTimeColumn"/></if>
+         <if test="entity.name != null"><include refid="nameColumn"/></if>
+         <if test="entity.code != null"><include refid="codeColumn"/></if>
+         <if test="entity.parentId != null"><include refid="parentIdColumn"/></if>
+         <if test="entity.status != null"><include refid="statusColumn"/></if>
+         <if test="entity.delete != null"><include refid="deleteColumn"/></if>
+         <if test="entity.description != null"><include refid="descriptionColumn"/></if>
+         <if test="entity.createId != null"><include refid="createIdColumn"/></if>
+         <if test="entity.updateId != null"><include refid="updateIdColumn"/></if>
+        </set>
+    </sql>
+
+    <sql id="entityColumn">
+       <include refid="createTimeColumn"/>
+       <include refid="updateTimeColumn"/>
+       <include refid="nameColumn"/>
+       <include refid="codeColumn"/>
+       <include refid="parentIdColumn"/>
+       <include refid="statusColumn"/>
+       <include refid="deleteColumn"/>
+       <include refid="descriptionColumn"/>
+       <include refid="createIdColumn"/>
+       <include refid="updateIdColumn"/>
+    </sql>
+    <!-- 通用查询结果列 -->
+    <sql id="queryListColumnBase">
+      t.`id`,
+      t.`create_time`,
+      t.`update_time`,
+       t.`name`,
+       t.`code`,
+       t.`parent_id`,
+       t.`status`,
+       t.`delete`,
+       t.`description`,
+       t.`create_id`,
+       t.`update_id`
+    </sql>
+    <!-- 通用查询结果列VO -->
+    <sql id="queryListColumn">
+        <include refid="queryListColumnBase"/>,
+        (select `name` from sys_user r where r.id = t.create_id) as create_name,
+        (select `name` from sys_user r where r.id = t.update_id) as update_name
+    </sql>
+    <!-- 条件通用查询列 -->
+    <sql id="queryListWhere">
+        <where>
+            <if test="query.id != null">
+                and t.id = #{query.id}
+            </if>
+            <if test="query.ids != null and query.ids.size > 0">
+                and t.id in
+                <foreach collection="query.ids" item="id" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.createId != null">
+                and t.create_id = #{query.createId}
+            </if>
+            <if test="query.updateId != null">
+                and t.update_id = #{query.updateId}
+            </if>
+            <if test="query.startTime != null">
+                and t.create_time &gt; = #{query.startTime}
+            </if>
+            <if test="query.endTime != null">
+                and t.create_time &lt; #{query.endTime}
+            </if>
+            <if test="query.parentId != null">
+                and t.parent_id = #{query.parentId}
+            </if>
+        </where>
+    </sql>
+
+    <sql id="order">
+        <choose>
+            <when test="query.sidx != null and query.sidx.trim() !='' and query.order != null and query.order.trim() !=''">
+                order by ${query.sidx} ${query.order}
+            </when>
+            <otherwise>
+                order by t.id desc
+            </otherwise>
+        </choose>
+    </sql>
+    <sql id="limit">
+        <if test="query.offset != null and query.offset > 0 and query.limit != null and query.limit > 0">
+            limit #{query.offset},#{query.limit}
+        </if>
+    </sql>
+
+
+
+    <update id="updateNotEmpty" parameterType="com.po.auth.domain.entity.SysOrganization" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        update `sys_organization`
+        <include refid="updateColumnNotNull"/>
+        where id = #{entity.id}
+    </update>
+
+
+    <update id="updateBatchNotEmpty" parameterType="java.util.Collection" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        <foreach collection="collection" item="entity" index="index" separator=";">
+            update `sys_organization`
+            <include refid="updateColumnNotNull"/>
+            where id = #{entity.id}
+        </foreach>
+    </update>
+
+    <update id="updateBatchByIdNotEmpty">
+        update `sys_organization`
+        <include refid="updateColumnNotNull"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+    <update id="updateBatchById">
+        update `sys_organization`
+        set
+        <include refid="entityColumn"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+
+    <select id="pageList" resultMap="sysOrganizationVoMap">
+        select
+        <include refid="queryListColumn"/>
+        from `sys_organization` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+    </select>
+
+    <select id="queryList" parameterType="com.po.auth.domain.dto.query.SysOrganizationQueryDTO" resultMap="sysOrganizationMap">
+        select
+        <include refid="queryListColumnBase"/>
+        from `sys_organization` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+        <include refid="limit"/>
+    </select>
+
+    <delete id="deleteByCondition" parameterType="com.po.auth.domain.dto.query.SysOrganizationQueryDTO">
+        delete from `sys_organization`
+        <where>
+            <if test="query.ids != null and query.ids.size > 0">
+                and id in
+                <foreach collection="query.ids" item="id" index="index" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.id != null">
+                and id = #{query.id}
+            </if>
+        </where>
+
+    </delete>
+
+
+
+    <select id="lastCode" resultType="java.lang.String">
+        select max(t.code) from `sys_organization` t where create_time >= FROM_UNIXTIME(UNIX_TIMESTAMP(DATE(CURDATE())));
+    </select>
+
+
+    <select id="recursionList" parameterType="java.lang.Long" resultMap="sysOrganizationMap">
+        WITH RECURSIVE tree (`id`,`create_time`,`update_time`,`name`,`code`,`parent_id`,`status`,`delete`,`description`,`create_id`,`update_id`,`create_name`,`update_name`) AS (
+        SELECT <include refid="queryListColumn"/> FROM sys_organization as t WHERE t.id  = #{rootId}
+        UNION ALL
+        SELECT <include refid="queryListColumn"/> FROM sys_organization as t INNER JOIN tree ON tree.id = t.parent_id
+        )
+        SELECT * FROM tree order by id asc;
+    </select>
+
+    <select id="recursionListIds" parameterType="java.lang.Long" resultType="java.lang.Long">
+        WITH RECURSIVE tree (`id`) AS (
+        SELECT t.id FROM sys_organization as t WHERE t.id  = #{rootId}
+        UNION ALL
+        SELECT t.id FROM sys_organization as t INNER JOIN tree ON tree.id = t.parent_id
+        )
+        SELECT * FROM tree order by id asc;
+    </select>
+
+    <select id="recursionListRootIds" parameterType="java.lang.Long" resultType="java.lang.Long">
+        WITH RECURSIVE tree (`id`) AS (
+            SELECT t.id FROM sys_organization as t WHERE t.id  in
+            <foreach collection="rootIds" item="rootId" open="(" separator="," close=")">
+                #{rootId}
+            </foreach>
+            UNION ALL
+            SELECT t.id FROM sys_organization as t INNER JOIN tree ON tree.id = t.parent_id
+        )
+        SELECT * FROM tree order by id asc;
+    </select>
+
+</mapper>

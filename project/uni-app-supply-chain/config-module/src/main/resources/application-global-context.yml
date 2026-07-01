@@ -1,0 +1,7 @@
+com:
+  po:
+    global:
+      context:
+        print-log: false
+        sql-log: org.apache.ibatis.logging.nologging.NoLoggingImpl
+        front-location: ./front/

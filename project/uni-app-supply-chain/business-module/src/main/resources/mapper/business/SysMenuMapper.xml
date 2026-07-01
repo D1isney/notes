@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.po.server.business.repository.mapper.SysMenuMapper">
+
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="sysMenuMap" type="com.po.domain.entity.SysMenu">
+        <id column="menu_permission" property="menuPermission"/>
+        <result column="id" property="id"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="menu_name" property="menuName"/>
+        <result column="parent_id" property="parentId"/>
+        <result column="order_num" property="orderNum"/>
+        <result column="path" property="path"/>
+        <result column="component" property="component"/>
+        <result column="route_name" property="routeName"/>
+        <result column="menu_type" property="menuType"/>
+        <result column="menu_status" property="menuStatus"/>
+        <result column="menu_icon" property="menuIcon"/>
+        <result column="create_id" property="createId"/>
+        <result column="update_id" property="updateId"/>
+        <result column="remark" property="remark"/>
+
+    </resultMap>
+
+    <!-- 通用查询映射结果 Vo) -->
+    <resultMap id="sysMenuVoMap" type="com.po.domain.vo.SysMenuJoinVO" extends="sysMenuMap">
+        <result column="create_name" property="createName"/>
+        <result column="update_name" property="updateName"/>
+    </resultMap>
+
+    <sql id="createTimeColumn">`create_time` = #{entity.createTime},</sql>
+    <sql id="updateTimeColumn">`update_time` = #{entity.updateTime},</sql>
+    <sql id="menuNameColumn">`menu_name` = #{entity.menuName},</sql>
+    <sql id="parentIdColumn">`parent_id` = #{entity.parentId},</sql>
+    <sql id="orderNumColumn">`order_num` = #{entity.orderNum},</sql>
+    <sql id="pathColumn">`path` = #{entity.path},</sql>
+    <sql id="componentColumn">`component` = #{entity.component},</sql>
+    <sql id="routeNameColumn">`route_name` = #{entity.routeName},</sql>
+    <sql id="menuTypeColumn">`menu_type` = #{entity.menuType},</sql>
+    <sql id="menuStatusColumn">`menu_status` = #{entity.menuStatus},</sql>
+    <sql id="menuIconColumn">`menu_icon` = #{entity.menuIcon},</sql>
+    <sql id="createIdColumn">`create_id` = #{entity.createId},</sql>
+    <sql id="updateIdColumn">`update_id` = #{entity.updateId},</sql>
+    <sql id="remarkColumn">`remark` = #{entity.remark}</sql>
+
+    <sql id="updateColumnNotNull">
+        <set>
+         <if test="entity.createTime != null"><include refid="createTimeColumn"/></if>
+         <if test="entity.updateTime != null"><include refid="updateTimeColumn"/></if>
+         <if test="entity.menuName != null"><include refid="menuNameColumn"/></if>
+         <if test="entity.parentId != null"><include refid="parentIdColumn"/></if>
+         <if test="entity.orderNum != null"><include refid="orderNumColumn"/></if>
+         <if test="entity.path != null"><include refid="pathColumn"/></if>
+         <if test="entity.component != null"><include refid="componentColumn"/></if>
+         <if test="entity.routeName != null"><include refid="routeNameColumn"/></if>
+         <if test="entity.menuType != null"><include refid="menuTypeColumn"/></if>
+         <if test="entity.menuStatus != null"><include refid="menuStatusColumn"/></if>
+         <if test="entity.menuIcon != null"><include refid="menuIconColumn"/></if>
+         <if test="entity.createId != null"><include refid="createIdColumn"/></if>
+         <if test="entity.updateId != null"><include refid="updateIdColumn"/></if>
+         <if test="entity.remark != null"><include refid="remarkColumn"/></if>
+        </set>
+    </sql>
+
+    <sql id="entityColumn">
+       <include refid="createTimeColumn"/>
+       <include refid="updateTimeColumn"/>
+       <include refid="menuNameColumn"/>
+       <include refid="parentIdColumn"/>
+       <include refid="orderNumColumn"/>
+       <include refid="pathColumn"/>
+       <include refid="componentColumn"/>
+       <include refid="routeNameColumn"/>
+       <include refid="menuTypeColumn"/>
+       <include refid="menuStatusColumn"/>
+       <include refid="menuIconColumn"/>
+       <include refid="createIdColumn"/>
+       <include refid="updateIdColumn"/>
+       <include refid="remarkColumn"/>
+    </sql>
+    <!-- 通用查询结果列 -->
+    <sql id="queryListColumnBase">
+      t.`menu_permission`,
+      t.`id`,
+      t.`create_time`,
+      t.`update_time`,
+       t.`menu_name`,
+       t.`parent_id`,
+       t.`order_num`,
+       t.`path`,
+       t.`component`,
+       t.`route_name`,
+       t.`menu_type`,
+       t.`menu_status`,
+       t.`menu_icon`,
+       t.`create_id`,
+       t.`update_id`,
+       t.`remark`
+    </sql>
+    <!-- 通用查询结果列VO -->
+    <sql id="queryListColumn">
+        <include refid="queryListColumnBase"/>,
+        (select `name` from sys_user r where r.id = t.create_id) as create_name,
+        (select `name` from sys_user r where r.id = t.update_id) as update_name
+    </sql>
+    <!-- 条件通用查询列 -->
+    <sql id="queryListWhere">
+        <where>
+            <if test="query.id != null">
+                and t.id = #{query.id}
+            </if>
+            <if test="query.ids != null and query.ids.size > 0">
+                and t.id in
+                <foreach collection="query.ids" item="id" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.createId != null">
+                and t.create_id = #{query.createId}
+            </if>
+            <if test="query.updateId != null">
+                and t.update_id = #{query.updateId}
+            </if>
+            <if test="query.startTime != null">
+                and t.create_time &gt; = #{query.startTime}
+            </if>
+            <if test="query.endTime != null">
+                and t.create_time &lt; #{query.endTime}
+            </if>
+        </where>
+    </sql>
+
+    <sql id="order">
+        <choose>
+            <when test="query.sidx != null and query.sidx.trim() !='' and query.order != null and query.order.trim() !=''">
+                order by ${query.sidx} ${query.order}
+            </when>
+            <otherwise>
+                order by t.id desc
+            </otherwise>
+        </choose>
+    </sql>
+    <sql id="limit">
+        <if test="query.offset != null and query.offset > 0 and query.limit != null and query.limit > 0">
+            limit #{query.offset},#{query.limit}
+        </if>
+    </sql>
+
+
+
+    <update id="updateNotEmpty" parameterType="com.po.domain.entity.SysMenu" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        update `sys_menu`
+        <include refid="updateColumnNotNull"/>
+        where id = #{entity.id}
+    </update>
+
+
+    <update id="updateBatchNotEmpty" parameterType="java.util.Collection" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        <foreach collection="collection" item="entity" index="index" separator=";">
+            update `sys_menu`
+            <include refid="updateColumnNotNull"/>
+            where id = #{entity.id}
+        </foreach>
+    </update>
+
+    <update id="updateBatchByIdNotEmpty">
+        update `sys_menu`
+        <include refid="updateColumnNotNull"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+    <update id="updateBatchById">
+        update `sys_menu`
+        set
+        <include refid="entityColumn"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+
+    <select id="pageList" resultMap="sysMenuVoMap">
+        select
+        <include refid="queryListColumn"/>
+        from `sys_menu` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+    </select>
+
+    <select id="queryList" parameterType="com.po.domain.query.SysMenuQueryDTO" resultMap="sysMenuMap">
+        select
+        <include refid="queryListColumnBase"/>
+        from `sys_menu` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+        <include refid="limit"/>
+    </select>
+
+    <delete id="deleteByCondition" parameterType="com.po.domain.query.SysMenuQueryDTO">
+        delete from `sys_menu`
+        <where>
+            <if test="query.ids != null and query.ids.size > 0">
+                and id in
+                <foreach collection="query.ids" item="id" index="index" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.id != null">
+                and id = #{query.id}
+            </if>
+        </where>
+
+    </delete>
+
+
+
+
+</mapper>

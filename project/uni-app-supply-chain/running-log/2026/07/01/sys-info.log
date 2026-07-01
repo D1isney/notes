@@ -1,0 +1,20 @@
+2026-07-02 00:04:05 [http-nio-80-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02 00:04:06 [http-nio-80-exec-2] INFO  c.p.a.listen.TokenAuthListenerImpl - 账号id: 1 ，账号用户名: admin 登录成功，本次登录 token 为: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJsb2dpbklkIjoxLCJlZmYiOjE3ODMxODEwNDYyMzQsInJuU3RyIjoiZGdlR2xEazl6eUZLWFVlRXVjSWxoNmJMNmF3UGU0dEcifQ.VI7PJKftHcnzUj9O4DJzMvkWSK6bqMkNE0v9mMSLK_s
+2026-07-02 00:04:06 [task-1] INFO  c.p.a.s.impl.SysUserServiceImpl - 用户[李伟]登录信息更新成功，IP:192.168.2.101,地址:192.168.2.101
+2026-07-02 00:04:41 [http-nio-80-exec-3] INFO  c.p.a.listen.TokenAuthListenerImpl - 账号id: 1 ，账号用户名: admin 登录成功，本次登录 token 为: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJsb2dpbklkIjoxLCJlZmYiOjE3ODMxODEwODEwNDAsInJuU3RyIjoiSkdZU2F4azdPNnJHVURuM3BudUMwZEZLM2J2TE93TlEifQ.ANai1bDIbFvxc5Ey9t2Xs6QmMXHspCXxgoXBKu1u7OI
+2026-07-02 00:04:41 [task-2] INFO  c.p.a.s.impl.SysUserServiceImpl - 用户[李伟]登录信息更新成功，IP:192.168.2.101,地址:192.168.2.101
+2026-07-02 00:04:55 [http-nio-80-exec-4] INFO  o.a.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in method name [0xf40x170xe00x10F ]. HTTP method names must be tokens
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:407)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:257)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-07-02 00:06:30 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-07-02 00:06:30 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed

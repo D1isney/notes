@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.po.file.repository.mapper.FileStructureMapper">
+
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="fileStructureMap" type="com.po.file.domain.entity.FileStructure">
+        <id column="structure_name" property="structureName"/>
+        <result column="id" property="id"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="unique_id" property="uniqueId"/>
+        <result column="parent_id" property="parentId"/>
+        <result column="left_value" property="leftValue"/>
+        <result column="right_value" property="rightValue"/>
+        <result column="is_delete" property="isDelete"/>
+        <result column="create_id" property="createId"/>
+        <result column="update_id" property="updateId"/>
+    </resultMap>
+
+    <!-- 通用查询映射结果 Vo) -->
+    <resultMap id="fileStructureVoMap" type="com.po.file.domain.vo.FileStructureJoinVO" extends="fileStructureMap">
+    </resultMap>
+
+    <sql id="createTimeColumn">`create_time` = #{entity.createTime},</sql>
+    <sql id="updateTimeColumn">`update_time` = #{entity.updateTime},</sql>
+    <sql id="uniqueIdColumn">`unique_id` = #{entity.uniqueId},</sql>
+    <sql id="parentIdColumn">`parent_id` = #{entity.parentId},</sql>
+    <sql id="leftValueColumn">`left_value` = #{entity.leftValue},</sql>
+    <sql id="rightValueColumn">`right_value` = #{entity.rightValue},</sql>
+    <sql id="isDeleteColumn">`is_delete` = #{entity.isDelete},</sql>
+    <sql id="createIdColumn">`create_id` = #{entity.createId},</sql>
+    <sql id="updateIdColumn">`update_id` = #{entity.updateId}</sql>
+
+    <sql id="updateColumnNotNull">
+        <set>
+            <if test="entity.createTime != null"><include refid="createTimeColumn"/></if>
+            <if test="entity.updateTime != null"><include refid="updateTimeColumn"/></if>
+            <if test="entity.uniqueId != null"><include refid="uniqueIdColumn"/></if>
+            <if test="entity.parentId != null"><include refid="parentIdColumn"/></if>
+            <if test="entity.leftValue != null"><include refid="leftValueColumn"/></if>
+            <if test="entity.rightValue != null"><include refid="rightValueColumn"/></if>
+            <if test="entity.isDelete != null"><include refid="isDeleteColumn"/></if>
+            <if test="entity.createId != null"><include refid="createIdColumn"/></if>
+            <if test="entity.updateId != null"><include refid="updateIdColumn"/></if>
+        </set>
+    </sql>
+
+    <sql id="entityColumn">
+        <include refid="createTimeColumn"/>
+        <include refid="updateTimeColumn"/>
+        <include refid="uniqueIdColumn"/>
+        <include refid="parentIdColumn"/>
+        <include refid="leftValueColumn"/>
+        <include refid="rightValueColumn"/>
+        <include refid="isDeleteColumn"/>
+        <include refid="createIdColumn"/>
+        <include refid="updateIdColumn"/>
+    </sql>
+    <!-- 通用查询结果列 -->
+    <sql id="queryListColumnBase">
+        t.`structure_name`,
+      t.`id`,
+      t.`create_time`,
+      t.`update_time`,
+       t.`unique_id`,
+       t.`parent_id`,
+       t.`left_value`,
+       t.`right_value`,
+       t.`is_delete`,
+       t.`create_id`,
+       t.`update_id`
+    </sql>
+    <!-- 通用查询结果列VO -->
+    <sql id="queryListColumn">
+        <include refid="queryListColumnBase"/>
+    </sql>
+    <!-- 条件通用查询列 -->
+    <sql id="queryListWhere">
+        <where>
+            <if test="query.id != null">
+                and t.id = #{query.id}
+            </if>
+            <if test="query.ids != null and query.ids.size > 0">
+                and t.id in
+                <foreach collection="query.ids" item="id" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.createId != null">
+                and t.create_id = #{query.createId}
+            </if>
+            <if test="query.updateId != null">
+                and t.update_id = #{query.updateId}
+            </if>
+            <if test="query.startTime != null">
+                and t.create_time &gt; = #{query.startTime}
+            </if>
+            <if test="query.endTime != null">
+                and t.create_time &lt; #{query.endTime}
+            </if>
+        </where>
+    </sql>
+
+    <sql id="order">
+        <choose>
+            <when test="query.sidx != null and query.sidx.trim() !='' and query.order != null and query.order.trim() !=''">
+                order by ${query.sidx} ${query.order}
+            </when>
+            <otherwise>
+                order by t.id desc
+            </otherwise>
+        </choose>
+    </sql>
+    <sql id="limit">
+        <if test="query.offset != null and query.offset > 0 and query.limit != null and query.limit > 0">
+            limit #{query.offset},#{query.limit}
+        </if>
+    </sql>
+
+
+
+    <update id="updateNotEmpty" parameterType="com.po.file.domain.entity.FileStructure" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        update `file_structure`
+        <include refid="updateColumnNotNull"/>
+        where id = #{entity.id}
+    </update>
+
+
+    <update id="updateBatchNotEmpty" parameterType="java.util.Collection" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        <foreach collection="collection" item="entity" index="index" separator=";">
+            update `file_structure`
+            <include refid="updateColumnNotNull"/>
+            where id = #{entity.id}
+        </foreach>
+    </update>
+
+    <update id="updateBatchByIdNotEmpty">
+        update `file_structure`
+        <include refid="updateColumnNotNull"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+    <update id="updateBatchById">
+        update `file_structure`
+        set
+        <include refid="entityColumn"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+
+    <select id="pageList" resultMap="fileStructureVoMap">
+        select
+        <include refid="queryListColumn"/>
+        from `file_structure` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+    </select>
+
+    <select id="queryList" parameterType="com.po.file.domain.dto.query.FileStructureQueryDTO" resultMap="fileStructureMap">
+        select
+        <include refid="queryListColumnBase"/>
+        from `file_structure` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+        <include refid="limit"/>
+    </select>
+
+    <delete id="deleteByCondition" parameterType="com.po.file.domain.dto.query.FileStructureQueryDTO">
+        delete from `file_structure`
+        <where>
+            <if test="query.ids != null and query.ids.size > 0">
+                and id in
+                <foreach collection="query.ids" item="id" index="index" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.id != null">
+                and id = #{query.id}
+            </if>
+        </where>
+
+    </delete>
+
+    <update id="updateLeftAndRightValues">
+        UPDATE `file_structure`
+        SET right_value = CASE WHEN right_value > #{rightValue} THEN right_Value + 2 ELSE right_Value END,
+            left_value = CASE WHEN left_value > #{rightValue} THEN left_value + 2 ELSE left_value END;
+    </update>
+
+    <select id="getAllChildrenByCurrentStructureId" resultType="com.po.file.domain.entity.FileStructure">
+        SELECT *
+        FROM `file_structure` t
+        WHERE t.left_value > #{fileStructure.leftValue}
+          AND t.right_value &lt; #{fileStructure.rightValue}
+          and t.is_delete = 0
+        ORDER BY t.left_value ASC
+    </select>
+
+
+</mapper>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.po.server.business.repository.mapper.SysRoleMapper">
+
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="sysRoleMap" type="com.po.domain.entity.SysRole">
+        <result column="id" property="id"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="role_name" property="roleName"/>
+        <result column="role_key" property="roleKey"/>
+        <result column="role_sort" property="roleSort"/>
+        <result column="role_status" property="roleStatus"/>
+        <result column="create_id" property="createId"/>
+        <result column="update_id" property="updateId"/>
+        <result column="remark" property="remark"/>
+
+    </resultMap>
+
+    <!-- 通用查询映射结果 Vo) -->
+    <resultMap id="sysRoleVoMap" type="com.po.domain.vo.SysRoleJoinVO" extends="sysRoleMap">
+        <result column="create_name" property="createName"/>
+        <result column="update_name" property="updateName"/>
+    </resultMap>
+
+    <sql id="createTimeColumn">`create_time` = #{entity.createTime},</sql>
+    <sql id="updateTimeColumn">`update_time` = #{entity.updateTime},</sql>
+    <sql id="roleNameColumn">`role_name` = #{entity.roleName},</sql>
+    <sql id="roleKeyColumn">`role_key` = #{entity.roleKey},</sql>
+    <sql id="roleSortColumn">`role_sort` = #{entity.roleSort},</sql>
+    <sql id="roleStatusColumn">`role_status` = #{entity.roleStatus},</sql>
+    <sql id="createIdColumn">`create_id` = #{entity.createId},</sql>
+    <sql id="updateIdColumn">`update_id` = #{entity.updateId},</sql>
+    <sql id="remarkColumn">`remark` = #{entity.remark}</sql>
+
+    <sql id="updateColumnNotNull">
+        <set>
+         <if test="entity.createTime != null"><include refid="createTimeColumn"/></if>
+         <if test="entity.updateTime != null"><include refid="updateTimeColumn"/></if>
+         <if test="entity.roleName != null"><include refid="roleNameColumn"/></if>
+         <if test="entity.roleKey != null"><include refid="roleKeyColumn"/></if>
+         <if test="entity.roleSort != null"><include refid="roleSortColumn"/></if>
+         <if test="entity.roleStatus != null"><include refid="roleStatusColumn"/></if>
+         <if test="entity.createId != null"><include refid="createIdColumn"/></if>
+         <if test="entity.updateId != null"><include refid="updateIdColumn"/></if>
+         <if test="entity.remark != null"><include refid="remarkColumn"/></if>
+        </set>
+    </sql>
+
+    <sql id="entityColumn">
+       <include refid="createTimeColumn"/>
+       <include refid="updateTimeColumn"/>
+       <include refid="roleNameColumn"/>
+       <include refid="roleKeyColumn"/>
+       <include refid="roleSortColumn"/>
+       <include refid="roleStatusColumn"/>
+       <include refid="createIdColumn"/>
+       <include refid="updateIdColumn"/>
+       <include refid="remarkColumn"/>
+    </sql>
+    <!-- 通用查询结果列 -->
+    <sql id="queryListColumnBase">
+      t.`id`,
+      t.`create_time`,
+      t.`update_time`,
+       t.`role_name`,
+       t.`role_key`,
+       t.`role_sort`,
+       t.`role_status`,
+       t.`create_id`,
+       t.`update_id`,
+       t.`remark`
+    </sql>
+    <!-- 通用查询结果列VO -->
+    <sql id="queryListColumn">
+        <include refid="queryListColumnBase"/>,
+        (select `name` from sys_user r where r.id = t.create_id) as create_name,
+        (select `name` from sys_user r where r.id = t.update_id) as update_name
+    </sql>
+    <!-- 条件通用查询列 -->
+    <sql id="queryListWhere">
+        <where>
+            <if test="query.id != null">
+                and t.id = #{query.id}
+            </if>
+            <if test="query.ids != null and query.ids.size > 0">
+                and t.id in
+                <foreach collection="query.ids" item="id" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.createId != null">
+                and t.create_id = #{query.createId}
+            </if>
+            <if test="query.updateId != null">
+                and t.update_id = #{query.updateId}
+            </if>
+            <if test="query.startTime != null">
+                and t.create_time &gt; = #{query.startTime}
+            </if>
+            <if test="query.endTime != null">
+                and t.create_time &lt; #{query.endTime}
+            </if>
+        </where>
+    </sql>
+
+    <sql id="order">
+        <choose>
+            <when test="query.sidx != null and query.sidx.trim() !='' and query.order != null and query.order.trim() !=''">
+                order by ${query.sidx} ${query.order}
+            </when>
+            <otherwise>
+                order by t.id desc
+            </otherwise>
+        </choose>
+    </sql>
+    <sql id="limit">
+        <if test="query.offset != null and query.offset > 0 and query.limit != null and query.limit > 0">
+            limit #{query.offset},#{query.limit}
+        </if>
+    </sql>
+
+
+
+    <update id="updateNotEmpty" parameterType="com.po.domain.entity.SysRole" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        update `sys_role`
+        <include refid="updateColumnNotNull"/>
+        where id = #{entity.id}
+    </update>
+
+
+    <update id="updateBatchNotEmpty" parameterType="java.util.Collection" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        <foreach collection="collection" item="entity" index="index" separator=";">
+            update `sys_role`
+            <include refid="updateColumnNotNull"/>
+            where id = #{entity.id}
+        </foreach>
+    </update>
+
+    <update id="updateBatchByIdNotEmpty">
+        update `sys_role`
+        <include refid="updateColumnNotNull"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+    <update id="updateBatchById">
+        update `sys_role`
+        set
+        <include refid="entityColumn"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+
+    <select id="pageList" resultMap="sysRoleVoMap">
+        select
+        <include refid="queryListColumn"/>
+        from `sys_role` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+    </select>
+
+    <select id="queryList" parameterType="com.po.domain.query.SysRoleQueryDTO" resultMap="sysRoleMap">
+        select
+        <include refid="queryListColumnBase"/>
+        from `sys_role` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+        <include refid="limit"/>
+    </select>
+
+    <delete id="deleteByCondition" parameterType="com.po.domain.query.SysRoleQueryDTO">
+        delete from `sys_role`
+        <where>
+            <if test="query.ids != null and query.ids.size > 0">
+                and id in
+                <foreach collection="query.ids" item="id" index="index" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.id != null">
+                and id = #{query.id}
+            </if>
+        </where>
+
+    </delete>
+
+
+
+
+</mapper>

@@ -1,0 +1,318 @@
+2026-07-01 23:30:11 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:30:11 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 34032 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:30:11 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:30:12 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+2026-07-01 23:30:12 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:179)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:417)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:290)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.po.web.server.WebServerApplication.main(WebServerApplication.java:34)
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'sysMenuController' for bean class [com.po.auth.controller.SysMenuController] conflicts with existing, non-compatible bean definition of same name and class [com.po.web.server.controller.SysMenuController]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288)
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:306)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165)
+	... 13 common frames omitted
+2026-07-01 23:34:24 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:34:24 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 33284 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:34:24 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:34:24 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+2026-07-01 23:34:24 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:179)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:417)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:290)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.po.web.server.WebServerApplication.main(WebServerApplication.java:34)
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'sysMenuCodeGeneratorStrategy' for bean class [com.po.auth.handler.code.SysMenuCodeGeneratorStrategy] conflicts with existing, non-compatible bean definition of same name and class [com.po.server.business.handler.code.SysMenuCodeGeneratorStrategy]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288)
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:306)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165)
+	... 13 common frames omitted
+2026-07-01 23:35:27 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:35:27 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 27132 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:35:27 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:35:28 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+2026-07-01 23:35:28 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:179)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:417)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:290)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.po.web.server.WebServerApplication.main(WebServerApplication.java:34)
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'sysRoleMenuCodeGeneratorStrategy' for bean class [com.po.auth.handler.code.SysRoleMenuCodeGeneratorStrategy] conflicts with existing, non-compatible bean definition of same name and class [com.po.server.business.handler.code.SysRoleMenuCodeGeneratorStrategy]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288)
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:306)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165)
+	... 13 common frames omitted
+2026-07-01 23:35:57 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:35:57 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 35692 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:35:57 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:35:58 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+2026-07-01 23:35:58 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:179)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:417)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:290)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.po.web.server.WebServerApplication.main(WebServerApplication.java:34)
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'sysOrganizationRepository' for bean class [com.po.auth.repository.SysOrganizationRepository] conflicts with existing, non-compatible bean definition of same name and class [com.po.server.business.repository.SysOrganizationRepository]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288)
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:306)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165)
+	... 13 common frames omitted
+2026-07-01 23:36:21 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:36:21 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 2548 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:36:21 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:36:22 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'sysMenuRepository' defined in class path resource [com/po/dev/config/auth/AuthConfig.class]: Cannot register bean definition [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=authConfig; factoryMethodName=sysMenuRepository; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [com/po/dev/config/auth/AuthConfig.class]] for bean 'sysMenuRepository' since there is already [Generic bean: class [com.po.server.business.repository.SysMenuRepository]; scope=singleton; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [F:\Github\notes\project\uni-app-supply-chain\business-module\target\classes\com\po\server\business\repository\SysMenuRepository.class]] bound.
+2026-07-01 23:36:22 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'sysMenuRepository', defined in class path resource [com/po/dev/config/auth/AuthConfig.class], could not be registered. A bean with that name has already been defined in file [F:\Github\notes\project\uni-app-supply-chain\business-module\target\classes\com\po\server\business\repository\SysMenuRepository.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-07-01 23:49:42 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:49:42 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 35032 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:49:42 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:49:43 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'sysMenuRepository' defined in class path resource [com/po/dev/config/auth/AuthConfig.class]: Cannot register bean definition [Root bean: class [null]; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=authConfig; factoryMethodName=sysMenuRepository; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [com/po/dev/config/auth/AuthConfig.class]] for bean 'sysMenuRepository' since there is already [Generic bean: class [com.po.server.business.repository.SysMenuRepository]; scope=singleton; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [F:\Github\notes\project\uni-app-supply-chain\business-module\target\classes\com\po\server\business\repository\SysMenuRepository.class]] bound.
+2026-07-01 23:49:43 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'sysMenuRepository', defined in class path resource [com/po/dev/config/auth/AuthConfig.class], could not be registered. A bean with that name has already been defined in file [F:\Github\notes\project\uni-app-supply-chain\business-module\target\classes\com\po\server\business\repository\SysMenuRepository.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-07-01 23:55:42 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:55:42 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 18652 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:55:42 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:55:43 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'sysMenuMapper' for bean class [com.po.server.business.repository.mapper.SysMenuMapper] conflicts with existing, non-compatible bean definition of same name and class [org.mybatis.spring.mapper.MapperFactoryBean]
+2026-07-01 23:55:43 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'sysMenuMapper' for bean class [com.po.server.business.repository.mapper.SysMenuMapper] conflicts with existing, non-compatible bean definition of same name and class [org.mybatis.spring.mapper.MapperFactoryBean]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361)
+	at org.mybatis.spring.mapper.ClassPathMapperScanner.checkCandidate(ClassPathMapperScanner.java:364)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288)
+	at org.mybatis.spring.mapper.ClassPathMapperScanner.doScan(ClassPathMapperScanner.java:255)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.scan(ClassPathBeanDefinitionScanner.java:255)
+	at org.mybatis.spring.mapper.MapperScannerConfigurer.postProcessBeanDefinitionRegistry(MapperScannerConfigurer.java:406)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:148)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.po.web.server.WebServerApplication.main(WebServerApplication.java:34)
+2026-07-01 23:56:30 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:56:30 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 30612 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:56:30 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:56:31 [main] INFO  o.a.c.core.AprLifecycleListener - An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-07-01 23:56:31 [main] INFO  o.a.c.core.AprLifecycleListener - Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-07-01 23:56:31 [main] INFO  o.a.c.core.AprLifecycleListener - OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-07-01 23:56:31 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9090"]
+2026-07-01 23:56:31 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-01 23:56:31 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-07-01 23:56:31 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-01 23:56:31 [main] ERROR o.s.b.w.e.tomcat.TomcatStarter - Error starting Tomcat context. Exception: org.springframework.beans.factory.BeanCreationException. Message: Error creating bean with name 'securityConfig': Injection of resource dependencies failed
+2026-07-01 23:56:31 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-07-01 23:56:31 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-07-01 23:56:32 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of method userDetails in com.po.dev.config.auth.AuthConfig required a bean of type 'com.po.auth.handler.code.SysUserCodeGeneratorStrategy' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.po.auth.handler.code.SysUserCodeGeneratorStrategy' in your configuration.
+
+2026-07-01 23:57:11 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:57:11 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 33188 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:57:11 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:57:11 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+2026-07-01 23:57:11 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.po.web.server.WebServerApplication]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:179)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:417)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:290)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:789)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:607)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.po.web.server.WebServerApplication.main(WebServerApplication.java:34)
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'sysMenuCodeGeneratorStrategy' for bean class [com.po.auth.handler.code.SysMenuCodeGeneratorStrategy] conflicts with existing, non-compatible bean definition of same name and class [com.po.server.business.handler.code.SysMenuCodeGeneratorStrategy]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:361)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:288)
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:306)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:246)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:197)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:165)
+	... 13 common frames omitted
+2026-07-01 23:57:35 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:57:35 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 24476 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:57:35 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:57:36 [main] INFO  o.a.c.core.AprLifecycleListener - An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-07-01 23:57:36 [main] INFO  o.a.c.core.AprLifecycleListener - Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-07-01 23:57:36 [main] INFO  o.a.c.core.AprLifecycleListener - OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-07-01 23:57:36 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9090"]
+2026-07-01 23:57:36 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-01 23:57:36 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-07-01 23:57:36 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-01 23:57:36 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2026-07-01 23:57:36 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-07-01 23:57:37 [main] ERROR o.s.b.w.e.tomcat.TomcatStarter - Error starting Tomcat context. Exception: org.springframework.beans.factory.BeanCreationException. Message: Error creating bean with name 'securityConfig': Injection of resource dependencies failed
+2026-07-01 23:57:37 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-07-01 23:57:37 [main] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [Druid-ConnectionPool-Create-231256831] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.park(LockSupport.java:371)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:519)
+ java.base/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
+ java.base/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1712)
+ com.alibaba.druid.pool.DruidDataSource$CreateConnectionThread.run(DruidDataSource.java:2921)
+2026-07-01 23:57:37 [main] WARN  o.a.c.loader.WebappClassLoaderBase - The web application [ROOT] appears to have started a thread named [Druid-ConnectionPool-Destroy-231256831] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Thread.sleep0(Native Method)
+ java.base/java.lang.Thread.sleep(Thread.java:509)
+ com.alibaba.druid.pool.DruidDataSource$DestroyConnectionThread.run(DruidDataSource.java:3020)
+2026-07-01 23:57:37 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-07-01 23:57:37 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-07-01 23:57:37 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-07-01 23:57:37 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of method identityMemberRepository in com.po.dev.config.auth.AuthConfig required a bean of type 'com.po.auth.repository.SysOrganizationRepository' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.po.auth.repository.SysOrganizationRepository' in your configuration.
+
+2026-07-01 23:58:13 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:58:13 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 28884 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:58:13 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:58:14 [main] INFO  o.a.c.core.AprLifecycleListener - An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-07-01 23:58:14 [main] INFO  o.a.c.core.AprLifecycleListener - Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-07-01 23:58:14 [main] INFO  o.a.c.core.AprLifecycleListener - OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-07-01 23:58:14 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9090"]
+2026-07-01 23:58:14 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-01 23:58:14 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-07-01 23:58:14 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-01 23:58:14 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2026-07-01 23:58:14 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-07-01 23:58:16 [main] INFO  c.t.c.g.AbstractImageCaptchaGenerator - 图片验证码[SpringMultiImageCaptchaGenerator]初始化...
+2026-07-01 23:58:16 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9090"]
+2026-07-01 23:58:16 [main] INFO  c.po.web.server.WebServerApplication - Started WebServerApplication in 3.787 seconds (process running for 4.23)
+2026-07-01 23:58:16 [main] INFO  c.p.w.s.r.WebServerRunnerApplication - -----------------WebServerRunnerApplication started--------------------
+2026-07-01 23:58:16 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目访问地址: http://localhost:9090
+2026-07-01 23:58:16 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目访问地址(外部访问): http://192.168.2.101:9090
+2026-07-01 23:58:16 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目接口文档地址: http://localhost:9090/doc.html
+2026-07-01 23:58:16 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目接口文档地址(外部访问): http://192.168.2.101:9090/doc.html
+2026-07-01 23:58:33 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-07-01 23:58:33 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-07-01 23:58:35 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-07-01 23:58:35 [main] INFO  c.po.web.server.WebServerApplication - Starting WebServerApplication using Java 21.0.6 with PID 8088 (F:\Github\notes\project\uni-app-supply-chain\web-server\target\classes started by qe249 in F:\Github\notes\project\uni-app-supply-chain)
+2026-07-01 23:58:35 [main] INFO  c.po.web.server.WebServerApplication - The following 7 profiles are active: "upload-dev", "druid-dev", "auth-dev", "log-dev", "cache-dev", "common-dev", "global-context"
+2026-07-01 23:58:36 [main] INFO  o.a.c.core.AprLifecycleListener - An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-07-01 23:58:36 [main] INFO  o.a.c.core.AprLifecycleListener - Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-07-01 23:58:36 [main] INFO  o.a.c.core.AprLifecycleListener - OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-07-01 23:58:36 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-80"]
+2026-07-01 23:58:36 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-01 23:58:36 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-07-01 23:58:36 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-01 23:58:36 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2026-07-01 23:58:36 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-07-01 23:58:38 [main] INFO  c.t.c.g.AbstractImageCaptchaGenerator - 图片验证码[SpringMultiImageCaptchaGenerator]初始化...
+2026-07-01 23:58:38 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-80"]
+2026-07-01 23:58:38 [main] INFO  c.po.web.server.WebServerApplication - Started WebServerApplication in 3.629 seconds (process running for 4.092)
+2026-07-01 23:58:38 [main] INFO  c.p.w.s.r.WebServerRunnerApplication - -----------------WebServerRunnerApplication started--------------------
+2026-07-01 23:58:38 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目访问地址: http://localhost:80
+2026-07-01 23:58:38 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目访问地址(外部访问): http://192.168.2.101:80
+2026-07-01 23:58:38 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目接口文档地址: http://localhost:80/doc.html
+2026-07-01 23:58:38 [main] INFO  c.p.w.s.config.SwaggerUrlPrinter - 项目接口文档地址(外部访问): http://192.168.2.101:80/doc.html

@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.po.auth.repository.mapper.SysUserMapper">
+
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="sysUserMap" type="com.po.auth.domain.entity.SysUser">
+        <id column="username" property="username"/>
+        <result column="id" property="id"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="password" property="password"/>
+        <result column="name" property="name"/>
+        <result column="phone" property="phone"/>
+        <result column="online_status" property="onlineStatus"/>
+        <result column="last_login_time" property="lastLoginTime"/>
+        <result column="home_location" property="homeLocation"/>
+        <result column="location_ip" property="locationIp"/>
+        <result column="account_non_expired" property="accountNonExpired"/>
+        <result column="account_non_locked" property="accountNonLocked"/>
+        <result column="credentials_non_expired" property="credentialsNonExpired"/>
+        <result column="enabled" property="enabled"/>
+        <result column="create_id" property="createId"/>
+        <result column="update_id" property="updateId"/>
+        <result column="white" property="white"/>
+        <result column="sys_organization_id" property="sysOrganizationId"/>
+    </resultMap>
+
+    <!-- 通用查询映射结果 Vo) -->
+    <resultMap id="sysUserVoMap" type="com.po.auth.domain.vo.SysUserJoinVO" extends="sysUserMap">
+    </resultMap>
+
+    <sql id="createTimeColumn">`create_time` = #{entity.createTime},</sql>
+    <sql id="updateTimeColumn">`update_time` = #{entity.updateTime},</sql>
+    <sql id="passwordColumn">`password` = #{entity.password},</sql>
+    <sql id="nameColumn">`name` = #{entity.name},</sql>
+    <sql id="phoneColumn">`phone` = #{entity.phone},</sql>
+    <sql id="onlineStatusColumn">`online_status` = #{entity.onlineStatus},</sql>
+    <sql id="lastLoginTimeColumn">`last_login_time` = #{entity.lastLoginTime},</sql>
+    <sql id="homeLocationColumn">`home_location` = #{entity.homeLocation},</sql>
+    <sql id="locationIpColumn">`location_ip` = #{entity.locationIp},</sql>
+    <sql id="accountNonExpiredColumn">`account_non_expired` = #{entity.accountNonExpired},</sql>
+    <sql id="accountNonLockedColumn">`account_non_locked` = #{entity.accountNonLocked},</sql>
+    <sql id="credentialsNonExpiredColumn">`credentials_non_expired` = #{entity.credentialsNonExpired},</sql>
+    <sql id="enabledColumn">`enabled` = #{entity.enabled},</sql>
+    <sql id="createIdColumn">`create_id` = #{entity.createId},</sql>
+    <sql id="updateIdColumn">`update_id` = #{entity.updateId},</sql>
+    <sql id="whiteColumn">`white` = #{entity.white},</sql>
+    <sql id="sysOrganizationIdColumn">`sys_organization_id` = #{entity.sysOrganizationId}</sql>
+
+    <sql id="updateColumnNotNull">
+        <set>
+            <if test="entity.createTime != null"><include refid="createTimeColumn"/></if>
+            <if test="entity.updateTime != null"><include refid="updateTimeColumn"/></if>
+            <if test="entity.password != null"><include refid="passwordColumn"/></if>
+            <if test="entity.name != null"><include refid="nameColumn"/></if>
+            <if test="entity.phone != null"><include refid="phoneColumn"/></if>
+            <if test="entity.onlineStatus != null"><include refid="onlineStatusColumn"/></if>
+            <if test="entity.lastLoginTime != null"><include refid="lastLoginTimeColumn"/></if>
+            <if test="entity.homeLocation != null"><include refid="homeLocationColumn"/></if>
+            <if test="entity.locationIp != null"><include refid="locationIpColumn"/></if>
+            <if test="entity.accountNonExpired != null"><include refid="accountNonExpiredColumn"/></if>
+            <if test="entity.accountNonLocked != null"><include refid="accountNonLockedColumn"/></if>
+            <if test="entity.credentialsNonExpired != null"><include refid="credentialsNonExpiredColumn"/></if>
+            <if test="entity.enabled != null"><include refid="enabledColumn"/></if>
+            <if test="entity.createId != null"><include refid="createIdColumn"/></if>
+            <if test="entity.updateId != null"><include refid="updateIdColumn"/></if>
+            <if test="entity.white != null"><include refid="whiteColumn"/></if>
+            <if test="entity.sysOrganizationId != null"><include refid="sysOrganizationIdColumn"/></if>
+        </set>
+    </sql>
+
+    <sql id="entityColumn">
+        <include refid="createTimeColumn"/>
+        <include refid="updateTimeColumn"/>
+        <include refid="passwordColumn"/>
+        <include refid="nameColumn"/>
+        <include refid="phoneColumn"/>
+        <include refid="onlineStatusColumn"/>
+        <include refid="lastLoginTimeColumn"/>
+        <include refid="homeLocationColumn"/>
+        <include refid="locationIpColumn"/>
+        <include refid="accountNonExpiredColumn"/>
+        <include refid="accountNonLockedColumn"/>
+        <include refid="credentialsNonExpiredColumn"/>
+        <include refid="enabledColumn"/>
+        <include refid="createIdColumn"/>
+        <include refid="updateIdColumn"/>
+        <include refid="whiteColumn"/>
+        <include refid="sysOrganizationIdColumn"/>
+    </sql>
+    <!-- 通用查询结果列 -->
+    <sql id="queryListColumnBase">
+        t.`username`,
+      t.`id`,
+      t.`create_time`,
+      t.`update_time`,
+       t.`password`,
+       t.`name`,
+       t.`phone`,
+       t.`online_status`,
+       t.`last_login_time`,
+       t.`home_location`,
+       t.`location_ip`,
+       t.`account_non_expired`,
+       t.`account_non_locked`,
+       t.`credentials_non_expired`,
+       t.`enabled`,
+       t.`create_id`,
+       t.`update_id`,
+       t.`white`,
+       t.`sys_organization_id`
+    </sql>
+    <!-- 通用查询结果列VO -->
+    <sql id="queryListColumn">
+        <include refid="queryListColumnBase"/>
+    </sql>
+    <!-- 条件通用查询列 -->
+    <sql id="queryListWhere">
+        <where>
+            <if test="query.id != null">
+                and t.id = #{query.id}
+            </if>
+            <if test="query.ids != null and query.ids.size > 0">
+                and t.id in
+                <foreach collection="query.ids" item="id" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.createId != null">
+                and t.create_id = #{query.createId}
+            </if>
+            <if test="query.updateId != null">
+                and t.update_id = #{query.updateId}
+            </if>
+            <if test="query.startTime != null">
+                and t.create_time &gt; = #{query.startTime}
+            </if>
+            <if test="query.endTime != null">
+                and t.create_time &lt; #{query.endTime}
+            </if>
+        </where>
+    </sql>
+
+    <sql id="order">
+        <choose>
+            <when test="query.sidx != null and query.sidx.trim() !='' and query.order != null and query.order.trim() !=''">
+                order by ${query.sidx} ${query.order}
+            </when>
+            <otherwise>
+                order by t.id desc
+            </otherwise>
+        </choose>
+    </sql>
+    <sql id="limit">
+        <if test="query.offset != null and query.offset > 0 and query.limit != null and query.limit > 0">
+            limit #{query.offset},#{query.limit}
+        </if>
+    </sql>
+
+
+
+    <update id="updateNotEmpty" parameterType="com.po.auth.domain.entity.SysUser" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        update `sys_user`
+        <include refid="updateColumnNotNull"/>
+        where id = #{entity.id}
+    </update>
+
+
+    <update id="updateBatchNotEmpty" parameterType="java.util.Collection" useGeneratedKeys="true" keyProperty="id" keyColumn="id">
+        <foreach collection="collection" item="entity" index="index" separator=";">
+            update `sys_user`
+            <include refid="updateColumnNotNull"/>
+            where id = #{entity.id}
+        </foreach>
+    </update>
+
+    <update id="updateBatchByIdNotEmpty">
+        update `sys_user`
+        <include refid="updateColumnNotNull"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+    <update id="updateBatchById">
+        update `sys_user`
+        set
+        <include refid="entityColumn"/>
+        where id in
+        <foreach collection="ids" item="item" index="index" separator="," open="(" close=")">
+            #{item}
+        </foreach>
+    </update>
+
+
+    <select id="pageList" resultMap="sysUserVoMap">
+        select
+        <include refid="queryListColumn"/>
+        from `sys_user` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+    </select>
+
+    <select id="queryList" parameterType="com.po.auth.domain.dto.query.SysUserQueryDTO" resultMap="sysUserMap">
+        select
+        <include refid="queryListColumnBase"/>
+        from `sys_user` t
+        <include refid="queryListWhere"/>
+        <include refid="order"/>
+        <include refid="limit"/>
+    </select>
+
+    <delete id="deleteByCondition" parameterType="com.po.auth.domain.dto.query.SysUserQueryDTO">
+        delete from `sys_user`
+        <where>
+            <if test="query.ids != null and query.ids.size > 0">
+                and id in
+                <foreach collection="query.ids" item="id" index="index" open="(" separator="," close=")">
+                    #{id}
+                </foreach>
+            </if>
+            <if test="query.id != null">
+                and id = #{query.id}
+            </if>
+        </where>
+
+    </delete>
+
+    <select id="getUserListByMenuId" resultType="com.po.auth.domain.entity.SysUser">
+        SELECT DISTINCT su.*
+        FROM sys_user su
+                 JOIN sys_user_role sur ON su.id = sur.user_id
+                 JOIN sys_role sr ON sur.role_id = sr.id
+                 JOIN sys_role_menu srm ON sr.id = srm.role_id
+                 JOIN sys_menu sm ON srm.menu_id = sm.id
+        WHERE sm.id = #{id};
+    </select>
+
+    <!-- 查询用户列表根据菜单ID集合 -->
+    <select id="getUserListByMenuIds" parameterType="java.util.List" resultType="com.po.auth.domain.entity.SysUser">
+        SELECT DISTINCT su.*
+        FROM sys_user su
+        JOIN sys_user_role sur ON su.id = sur.user_id
+        JOIN sys_role sr ON sur.role_id = sr.id
+        JOIN sys_role_menu srm ON sr.id = srm.role_id
+        WHERE srm.menu_id IN
+        <foreach item="menuId" index="index" collection="list" open="(" separator="," close=")">
+            #{menuId}
+        </foreach>
+    </select>
+
+
+
+
+</mapper>

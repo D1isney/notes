@@ -1,0 +1,9 @@
+# 日志配置
+logging:
+  # 日志级别
+  level:
+    # 配置包名
+    com.po: debug
+    # 配置包名
+    org.springframework: warn
+  config: classpath:logback-spring.xml
