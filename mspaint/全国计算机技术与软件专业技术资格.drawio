@@ -16,24 +16,36 @@
         <mxCell id="64A_lJk76kOdDTsX0JjM-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="指令译码器" vertex="1">
           <mxGeometry height="60" width="120" x="827" y="372" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-49" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-50" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-51" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="887" y="630" />
-              <mxPoint x="560" y="630" />
+              <mxPoint x="917" y="660" />
+              <mxPoint x="170" y="660" />
+              <mxPoint x="170" y="377" />
             </Array>
-            <mxPoint x="560" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-52" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="917" y="660" />
+              <mxPoint x="170" y="660" />
+              <mxPoint x="170" y="235" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="指令寄存器" vertex="1">
           <mxGeometry height="60" width="120" x="827" y="550" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-48" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-48" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="560" y="630" />
               <mxPoint x="250" y="630" />
-              <mxPoint x="250" y="220" />
+              <mxPoint x="250" y="205" />
             </Array>
           </mxGeometry>
         </mxCell>
