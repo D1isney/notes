@@ -4,19 +4,19 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="64A_lJk76kOdDTsX0JjM-74" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;sketch=1;curveFitting=1;jiggle=2;" value="" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-74" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="" vertex="1">
           <mxGeometry height="980" width="980" x="469.90999999999997" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="存储器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="存储器" vertex="1">
           <mxGeometry height="60" width="120" x="289.90999999999997" y="270" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="输入/输出接口" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="输入/输出接口" vertex="1">
           <mxGeometry height="60" width="120" x="289.90999999999997" y="427" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="操作控制器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="操作控制器" vertex="1">
           <mxGeometry height="60" width="120" x="1096.91" y="280" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="指令译码器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="指令译码器" vertex="1">
           <mxGeometry height="60" width="120" x="1096.91" y="452" as="geometry" />
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-50" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-8">
@@ -58,7 +58,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="指令寄存器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="指令寄存器" vertex="1">
           <mxGeometry height="60" width="120" x="1096.91" y="630" as="geometry" />
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-48" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-3">
@@ -70,22 +70,22 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="缓存寄存器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="缓存寄存器" vertex="1">
           <mxGeometry height="60" width="220" x="719.91" y="630" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="状态条件寄存器（PSW）" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="状态条件寄存器（PSW）" vertex="1">
           <mxGeometry height="60" width="146.09" x="543.91" y="487" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="累加器（AC）" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="累加器（AC）" vertex="1">
           <mxGeometry height="60" width="140" x="679.91" y="310" as="geometry" />
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-43" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="算术逻辑单元（ALU）" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="算术逻辑单元（ALU）" vertex="1">
           <mxGeometry height="60" width="160.09" x="759.91" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="程序计数器（PC）" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="程序计数器（PC）" vertex="1">
           <mxGeometry height="60" width="120" x="1096.91" y="760" as="geometry" />
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-55" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-4">
@@ -114,7 +114,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="地址寄存器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="地址寄存器" vertex="1">
           <mxGeometry height="60" width="120" x="1098.41" y="900" as="geometry" />
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="时钟状态反馈" vertex="1">
@@ -312,10 +312,10 @@
         <mxCell id="W8XvLKdll8AYIj5fdm6m-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;sketch=1;curveFitting=1;jiggle=2;" value="CPU" vertex="1">
           <mxGeometry height="30" width="50" x="1399.91" y="1030" as="geometry" />
         </mxCell>
-        <mxCell id="W8XvLKdll8AYIj5fdm6m-4" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;算术逻辑单元（ALU）&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;ALU是运算器的重要组成部件，负责处理数据，实现对数据的算术运算和逻辑运算。&lt;/p&gt;" vertex="1">
+        <mxCell id="W8XvLKdll8AYIj5fdm6m-4" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;算术逻辑单元（ALU）&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;ALU是运算器的重要组成部件，负责处理数据，实现对数据的算术运算和逻辑运算。&lt;/p&gt;" vertex="1">
           <mxGeometry height="90" width="260" x="469.91" y="-210" as="geometry" />
         </mxCell>
-        <mxCell id="W8XvLKdll8AYIj5fdm6m-5" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;累加寄存器（AC）&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;AC通常简称为累加器，它是一个通用寄存器，其功能是当运算器的算术逻辑单元执行算术或逻辑运算时，为ALU提供一个工作区。&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;例如，在执行减法运算时，先将被减数取出暂存在AC钟，再从内存器中取出减数，然后同AC的内容相减，将所得到的结果送回AC中。运算的结果是放在累加器中的。运算器至少要有一个累加寄存器。&lt;/p&gt;" vertex="1">
+        <mxCell id="W8XvLKdll8AYIj5fdm6m-5" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;累加寄存器（AC）&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;AC通常简称为累加器，它是一个通用寄存器，其功能是当运算器的算术逻辑单元执行算术或逻辑运算时，为ALU提供一个工作区。&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;例如，在执行减法运算时，先将被减数取出暂存在AC钟，再从内存器中取出减数，然后同AC的内容相减，将所得到的结果送回AC中。运算的结果是放在累加器中的。运算器至少要有一个累加寄存器。&lt;/p&gt;" vertex="1">
           <mxGeometry height="180" width="260" x="469.91" y="-110" as="geometry" />
         </mxCell>
       </root>
