@@ -51,7 +51,7 @@
             <Array as="points">
               <mxPoint x="917" y="660" />
               <mxPoint x="560" y="660" />
-              <mxPoint x="560" y="820" />
+              <mxPoint x="560" y="850" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -94,8 +94,9 @@
         <mxCell id="64A_lJk76kOdDTsX0JjM-57" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="917" y="900" />
-              <mxPoint x="-30" y="900" />
+              <mxPoint x="917" y="880" />
+              <mxPoint x="917" y="940" />
+              <mxPoint x="-30" y="940" />
               <mxPoint x="-30" y="362" />
             </Array>
           </mxGeometry>
@@ -103,14 +104,15 @@
         <mxCell id="64A_lJk76kOdDTsX0JjM-59" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="917" y="900" />
-              <mxPoint x="-30" y="900" />
+              <mxPoint x="917" y="880" />
+              <mxPoint x="917" y="940" />
+              <mxPoint x="-30" y="940" />
               <mxPoint x="-30" y="205" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="地址寄存器" vertex="1">
-          <mxGeometry height="60" width="120" x="827" y="790" as="geometry" />
+          <mxGeometry height="60" width="120" x="828.5" y="820" as="geometry" />
         </mxCell>
         <mxCell id="64A_lJk76kOdDTsX0JjM-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="时钟状态反馈" vertex="1">
           <mxGeometry height="60" width="100" x="1120" y="200" as="geometry" />
@@ -246,6 +248,12 @@
             <mxPoint x="886.5" y="540" as="sourcePoint" />
             <mxPoint x="886.5" y="450" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="地址总线ABUS" vertex="1">
+          <mxGeometry height="40" width="110" x="10" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="数据总线DBUS" vertex="1">
+          <mxGeometry height="40" width="110" x="450" y="660" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
