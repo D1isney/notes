@@ -1,28 +1,28 @@
 <mxfile host="app.diagrams.net">
   <diagram name="软件设计师-中级" id="3ezVqw3bDzG4MMzJYqpZ">
-    <mxGraphModel dx="1802" dy="536" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2539" dy="910" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="64A_lJk76kOdDTsX0JjM-74" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
-          <mxGeometry height="990" width="990" x="200" as="geometry" />
+        <mxCell id="64A_lJk76kOdDTsX0JjM-74" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;sketch=1;curveFitting=1;jiggle=2;" value="" vertex="1">
+          <mxGeometry height="980" width="980" x="200" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="存储器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="存储器" vertex="1">
           <mxGeometry height="60" width="120" x="20" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="输入/输出接口" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="输入/输出接口" vertex="1">
           <mxGeometry height="60" width="120" x="20" y="347" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="操作控制器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="操作控制器" vertex="1">
           <mxGeometry height="60" width="120" x="827" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="指令译码器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="指令译码器" vertex="1">
           <mxGeometry height="60" width="120" x="827" y="372" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-50" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-8">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-50" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-51" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-4">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-51" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="917" y="660" />
@@ -31,7 +31,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-52" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-52" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="917" y="660" />
@@ -40,7 +40,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-53" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-13">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-53" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-13">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="917" y="660" />
@@ -49,7 +49,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-54" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-14">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-54" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-14">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="917" y="660" />
@@ -58,10 +58,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="指令寄存器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="指令寄存器" vertex="1">
           <mxGeometry height="60" width="120" x="827" y="550" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-48" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-48" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="560" y="630" />
@@ -70,31 +70,31 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="缓存寄存器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="缓存寄存器" vertex="1">
           <mxGeometry height="60" width="220" x="450" y="550" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="状态条件寄存器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="状态条件寄存器" vertex="1">
           <mxGeometry height="60" width="120" x="274" y="407" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="累加器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="累加器" vertex="1">
           <mxGeometry height="60" width="140" x="410" y="230" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-43" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-9">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-43" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="ALU" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="ALU" vertex="1">
           <mxGeometry height="60" width="120" x="490" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="程序计数器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="程序计数器" vertex="1">
           <mxGeometry height="60" width="120" x="827" y="680" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-55" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-4">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-55" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-56" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-56" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-57" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-4">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-57" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="917" y="880" />
@@ -104,7 +104,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-59" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="64A_lJk76kOdDTsX0JjM-3">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-59" edge="1" parent="1" source="64A_lJk76kOdDTsX0JjM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;sketch=1;curveFitting=1;jiggle=2;" target="64A_lJk76kOdDTsX0JjM-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="917" y="880" />
@@ -114,130 +114,130 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="地址寄存器" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="地址寄存器" vertex="1">
           <mxGeometry height="60" width="120" x="828.5" y="820" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="时钟状态反馈" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="时钟状态反馈" vertex="1">
           <mxGeometry height="60" width="100" x="1066" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="1060" y="230" as="sourcePoint" />
             <mxPoint x="970" y="229" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="830" y="360" as="sourcePoint" />
             <mxPoint x="830" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="850" y="360" as="sourcePoint" />
             <mxPoint x="850" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="870" y="360" as="sourcePoint" />
             <mxPoint x="870" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="890" y="360" as="sourcePoint" />
             <mxPoint x="890" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="910" y="360" as="sourcePoint" />
             <mxPoint x="910" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="930" y="360" as="sourcePoint" />
             <mxPoint x="930" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="947" y="360" as="sourcePoint" />
             <mxPoint x="947" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="829" y="180" as="sourcePoint" />
             <mxPoint x="829" y="100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="849" y="180" as="sourcePoint" />
             <mxPoint x="849" y="100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="869" y="180" as="sourcePoint" />
             <mxPoint x="869" y="100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="889" y="180" as="sourcePoint" />
             <mxPoint x="889" y="100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="909" y="180" as="sourcePoint" />
             <mxPoint x="909" y="100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="929" y="180" as="sourcePoint" />
             <mxPoint x="929" y="100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="946" y="180" as="sourcePoint" />
             <mxPoint x="946" y="100" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="执行指令控制" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="执行指令控制" vertex="1">
           <mxGeometry height="70" width="123" x="827" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-40" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-40" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="700" y="580" as="sourcePoint" />
             <mxPoint x="800" y="580" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-42" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-42" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="100" relative="1" width="100" as="geometry">
             <mxPoint x="530" y="540" as="sourcePoint" />
             <mxPoint x="530" y="310" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-44" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-44" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="600" y="540" as="sourcePoint" />
             <mxPoint x="600" y="110" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-45" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-45" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="530" y="220" as="sourcePoint" />
             <mxPoint x="530" y="110" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-46" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-46" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
               <mxPoint x="430" y="80" />
@@ -246,68 +246,74 @@
             <mxPoint x="430" y="220" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-47" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-47" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="886.5" y="540" as="sourcePoint" />
             <mxPoint x="886.5" y="450" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="地址总线ABUS" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="地址总线ABUS" vertex="1">
           <mxGeometry height="40" width="110" x="10" y="860" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="数据总线DBUS" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="数据总线DBUS" vertex="1">
           <mxGeometry height="40" width="110" x="450" y="660" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-62" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-62" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="389" y="579.5" as="sourcePoint" />
             <mxPoint x="439" y="579.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="C" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="C" vertex="1">
           <mxGeometry height="40" width="66" x="328" y="560" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-64" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-64" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="570" y="260" as="sourcePoint" />
             <mxPoint x="550" y="259" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="C" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="C" vertex="1">
           <mxGeometry height="40" width="60" x="550" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="C" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="C" vertex="1">
           <mxGeometry height="40" width="66" x="1000" y="560" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-68" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-68" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="1020" y="580" as="sourcePoint" />
             <mxPoint x="960" y="580" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-69" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="C" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-69" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="C" vertex="1">
           <mxGeometry height="40" width="66" x="1000" y="382" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-70" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-70" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="1020" y="402" as="sourcePoint" />
             <mxPoint x="960" y="402" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="C" vertex="1">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="C" vertex="1">
           <mxGeometry height="40" width="66" x="1000" y="690" as="geometry" />
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-72" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-72" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="1020" y="710" as="sourcePoint" />
             <mxPoint x="960" y="710" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="64A_lJk76kOdDTsX0JjM-73" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" value="">
+        <mxCell id="64A_lJk76kOdDTsX0JjM-73" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="886.5" y="760" as="sourcePoint" />
             <mxPoint x="886.5" y="810" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="W8XvLKdll8AYIj5fdm6m-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;sketch=1;curveFitting=1;jiggle=2;" value="算术逻辑单元" vertex="1">
+          <mxGeometry height="30" width="100" x="294" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="W8XvLKdll8AYIj5fdm6m-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;sketch=1;curveFitting=1;jiggle=2;" value="CPU" vertex="1">
+          <mxGeometry height="30" width="50" x="1130" y="950" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
