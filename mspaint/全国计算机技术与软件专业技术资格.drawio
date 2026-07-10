@@ -4,6 +4,39 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="64A_lJk76kOdDTsX0JjM-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="存储器" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="输入/输出接口" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="操作控制器" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="指令译码器" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="指令寄存器" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="缓存寄存器" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="状态条件寄存器" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="累加器" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="ALU" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="程序计数器" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="64A_lJk76kOdDTsX0JjM-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="地址寄存器" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="680" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
