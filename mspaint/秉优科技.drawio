@@ -2627,6 +2627,36 @@
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="报表引擎" vertex="1">
           <mxGeometry height="40" width="60" x="460" y="370" as="geometry" />
         </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="数据层" vertex="1">
+          <mxGeometry height="30" width="400" x="120" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="实时数据库" vertex="1">
+          <mxGeometry height="40" width="200" x="120" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="关系型数据库" vertex="1">
+          <mxGeometry height="40" width="200" x="320" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="采集层" vertex="1">
+          <mxGeometry height="30" width="400" x="120" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="" vertex="1">
+          <mxGeometry height="160" width="400" x="120" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="OPC UA" vertex="1">
+          <mxGeometry height="40" width="140" x="130" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Modbus" vertex="1">
+          <mxGeometry height="40" width="140" x="130" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="S7" vertex="1">
+          <mxGeometry height="40" width="140" x="360" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="TCP/IP" vertex="1">
+          <mxGeometry height="40" width="140" x="360" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="JRf7SvzwX5nE3RQpLOaN-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="多协议数据采集网关" vertex="1">
+          <mxGeometry height="30" width="380" x="130" y="660" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
