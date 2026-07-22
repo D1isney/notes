@@ -2587,10 +2587,13 @@
     </mxGraphModel>
   </diagram>
   <diagram id="_K7wGyV2NT4t8s2TIByy" name="支架生产线">
-    <mxGraphModel dx="1860" dy="576" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2892" dy="1152" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="ZIGcHfKFFEj3ZjxEmhtV-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="130" width="725" x="-42.5" y="1090" as="geometry" />
+        </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
           <mxGeometry height="120" width="480" x="80" y="110" as="geometry" />
         </mxCell>
@@ -2654,23 +2657,20 @@
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="多协议数据采集网关" vertex="1">
           <mxGeometry height="70" width="180" x="220" y="780" as="geometry" />
         </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="设备层" vertex="1">
-          <mxGeometry height="30" width="400" x="110" y="1130" as="geometry" />
-        </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="PLC控制器" vertex="1">
-          <mxGeometry height="40" width="130" x="110" y="1170" as="geometry" />
+          <mxGeometry height="40" width="110" x="-17.5" y="1159" as="geometry" />
         </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="传感器" vertex="1">
-          <mxGeometry height="40" width="130" x="240" y="1170" as="geometry" />
+          <mxGeometry height="40" width="110" x="266" y="1159" as="geometry" />
         </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="工业相机" vertex="1">
-          <mxGeometry height="40" width="140" x="370" y="1170" as="geometry" />
+          <mxGeometry height="40" width="105" x="562.5" y="1159" as="geometry" />
         </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="变频器" vertex="1">
-          <mxGeometry height="40" width="130" x="110" y="1210" as="geometry" />
+          <mxGeometry height="40" width="110" x="122.5" y="1159" as="geometry" />
         </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="只能仪表" vertex="1">
-          <mxGeometry height="40" width="130" x="240" y="1210" as="geometry" />
+          <mxGeometry height="40" width="110" x="411" y="1159" as="geometry" />
         </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Verdana;fontStyle=0;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;展示层&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="400" x="115" y="120" as="geometry" />
@@ -2681,103 +2681,35 @@
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Verdana;fontStyle=0;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;数据层&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="550" x="45" y="510" as="geometry" />
         </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-46" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-13" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-16" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="70" y="240" />
-              <mxPoint x="30" y="270" />
-            </Array>
-            <mxPoint x="30" y="290" as="sourcePoint" />
-            <mxPoint x="80" y="240" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-47" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-13" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-18" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="160" y="240" />
-            </Array>
-            <mxPoint x="-20" y="220" as="sourcePoint" />
-            <mxPoint x="30" y="170" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="JRf7SvzwX5nE3RQpLOaN-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Verdana;fontStyle=0;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;采集层&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="850" x="-120" y="710" as="geometry" />
         </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-50" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-14" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-17" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="260" y="250" />
-            </Array>
-            <mxPoint x="310" y="290" as="sourcePoint" />
-            <mxPoint x="360" y="240" as="targetPoint" />
+        <mxCell id="ZIGcHfKFFEj3ZjxEmhtV-2" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-15" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="JRf7SvzwX5nE3RQpLOaN-10" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="250" y="340" as="sourcePoint" />
+            <mxPoint x="350" y="240" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-51" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-13" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-21" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="270" y="230" />
-              <mxPoint x="260" y="270" />
-            </Array>
-            <mxPoint x="220" y="270" as="sourcePoint" />
-            <mxPoint x="270" y="220" as="targetPoint" />
+        <mxCell id="ZIGcHfKFFEj3ZjxEmhtV-3" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="JRf7SvzwX5nE3RQpLOaN-15" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="319.67" y="500" as="sourcePoint" />
+            <mxPoint x="319.67" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-52" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-14" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.532;exitY=1.066;exitDx=0;exitDy=0;exitPerimeter=0;" target="JRf7SvzwX5nE3RQpLOaN-21" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="360" y="250" />
-            </Array>
-            <mxPoint x="200" y="290" as="sourcePoint" />
-            <mxPoint x="250" y="240" as="targetPoint" />
+        <mxCell id="ZIGcHfKFFEj3ZjxEmhtV-4" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="319.67" y="700" as="sourcePoint" />
+            <mxPoint x="320" y="610" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-53" edge="1" parent="1" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JRf7SvzwX5nE3RQpLOaN-19" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="290" y="240" />
-              <mxPoint x="330" y="270" />
-            </Array>
-            <mxPoint x="200" y="200" as="sourcePoint" />
-            <mxPoint x="350" y="410" as="targetPoint" />
+        <mxCell id="ZIGcHfKFFEj3ZjxEmhtV-5" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="319.41" y="1090" as="sourcePoint" />
+            <mxPoint x="319.74" y="1000" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-54" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-14" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-20" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="460" y="220" />
-              <mxPoint x="440" y="280" />
-            </Array>
-            <mxPoint x="190" y="470" as="sourcePoint" />
-            <mxPoint x="240" y="420" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-55" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-14" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-22" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="485" y="250" />
-              <mxPoint x="510" y="290" />
-            </Array>
-            <mxPoint x="500" y="280" as="sourcePoint" />
-            <mxPoint x="550" y="230" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-56" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-14" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-23" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="480" y="290" />
-            </Array>
-            <mxPoint x="330" y="460" as="sourcePoint" />
-            <mxPoint x="380" y="410" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="JRf7SvzwX5nE3RQpLOaN-58" edge="1" parent="1" source="JRf7SvzwX5nE3RQpLOaN-16" style="curved=1;endArrow=classic;html=1;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="JRf7SvzwX5nE3RQpLOaN-26" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="70" y="480" />
-            </Array>
-            <mxPoint x="40" y="470" as="sourcePoint" />
-            <mxPoint x="90" y="420" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="ZIGcHfKFFEj3ZjxEmhtV-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Verdana;fontStyle=0;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;设备层&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="725" x="-42.5" y="1100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
