@@ -2587,7 +2587,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="_K7wGyV2NT4t8s2TIByy" name="支架生产线">
-    <mxGraphModel dx="2597" dy="987" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2241" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2711,11 +2711,272 @@
         <mxCell id="ZIGcHfKFFEj3ZjxEmhtV-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Verdana;fontStyle=0;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;设备层&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="725" x="-42.5" y="1100" as="geometry" />
         </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A237E;strokeColor=#0D1445;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="🖥️ 展示层" vertex="1">
+          <mxGeometry height="50" width="900" x="-200" y="1630" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF6;strokeColor=#1A237E;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1A237E;align=center;verticalAlign=middle;" value="📊 大屏看板&lt;div style=&quot;font-size:13px;color:#3949AB;&quot;&gt;综合监控 / 产线状态 / 数据看板&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="300" x="-150" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF6;strokeColor=#1A237E;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1A237E;align=center;verticalAlign=middle;" value="🌐 Web管理后台&lt;div style=&quot;font-size:13px;color:#3949AB;&quot;&gt;参数管理 / 报表查询 / 系统配置&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="300" x="350" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-103" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BF360C;strokeColor=#751F06;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="⚙️ 服务层" vertex="1">
+          <mxGeometry height="50" width="900" x="-200" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📝 参数管理" vertex="1">
+          <mxGeometry height="45" width="130" x="-160" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-105" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📈 实时监控" vertex="1">
+          <mxGeometry height="45" width="130" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="🔌 接口服务" vertex="1">
+          <mxGeometry height="45" width="130" x="160" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-107" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📊 统计分析" vertex="1">
+          <mxGeometry height="45" width="130" x="320" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📋 数据对比" vertex="1">
+          <mxGeometry height="45" width="130" y="1955" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-109" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="🔐 权限管理" vertex="1">
+          <mxGeometry height="45" width="130" x="160" y="1955" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-110" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📨 消息推送" vertex="1">
+          <mxGeometry height="45" width="130" x="320" y="1955" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-111" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B5E20;strokeColor=#0B3010;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="💾 数据层" vertex="1">
+          <mxGeometry height="50" width="900" x="-200" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-112" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#1B5E20;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1B5E20;align=center;verticalAlign=middle;" value="⚡ 实时数据库&lt;div style=&quot;font-size:13px;color:#388E3C;&quot;&gt;时序数据存储&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="-110" y="2120" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-113" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#1B5E20;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1B5E20;align=center;verticalAlign=middle;" value="🗄️ 关系型数据库&lt;div style=&quot;font-size:13px;color:#388E3C;&quot;&gt;业务数据存储&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="310" y="2120" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-114" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E65100;strokeColor=#8C2F00;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="📡 采集层" vertex="1">
+          <mxGeometry height="50" width="900" x="-200" y="2230" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-115" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="OPC UA" vertex="1">
+          <mxGeometry height="40" width="110" x="-160" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-116" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="Modbus" vertex="1">
+          <mxGeometry height="40" width="110" x="-10" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-117" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="S7" vertex="1">
+          <mxGeometry height="40" width="110" x="140" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-118" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="TCP/IP" vertex="1">
+          <mxGeometry height="40" width="110" x="290" y="2300" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-119" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;strokeWidth=2.5;arcSize=8;shadow=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;fontStyle=1;align=center;verticalAlign=middle;" value="🔁 多协议数据采集网关" vertex="1">
+          <mxGeometry height="45" width="220" x="90" y="2365" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-120" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4A148C;strokeColor=#2C0054;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="🔌 设备层" vertex="1">
+          <mxGeometry height="50" width="900" x="-200" y="2460" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-121" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="🔘 PLC控制器" vertex="1">
+          <mxGeometry height="45" width="130" x="-150" y="2530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-122" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="⚡ 变频器" vertex="1">
+          <mxGeometry height="45" width="130" x="30" y="2530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-123" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="📡 传感器" vertex="1">
+          <mxGeometry height="45" width="130" x="210" y="2530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-124" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="📟 智能仪表" vertex="1">
+          <mxGeometry height="45" width="130" x="390" y="2530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-125" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="📷 工业相机" vertex="1">
+          <mxGeometry height="45" width="130" x="570" y="2530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-126" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-121" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#4A148C;strokeWidth=1.5;fillColor=#7B1FA2;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-119">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="-85" y="2575" as="sourcePoint" />
+            <mxPoint x="90" y="2387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-127" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-122" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#4A148C;strokeWidth=1.5;fillColor=#7B1FA2;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-119">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="95" y="2575" as="sourcePoint" />
+            <mxPoint x="200" y="2387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-128" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-123" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#4A148C;strokeWidth=1.5;fillColor=#7B1FA2;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-119">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="275" y="2575" as="sourcePoint" />
+            <mxPoint x="310" y="2387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-129" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-124" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#4A148C;strokeWidth=1.5;fillColor=#7B1FA2;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-119">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="455" y="2575" as="sourcePoint" />
+            <mxPoint x="420" y="2387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-130" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-125" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#4A148C;strokeWidth=1.5;fillColor=#7B1FA2;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-119">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="635" y="2575" as="sourcePoint" />
+            <mxPoint x="530" y="2387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-131" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-119" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#E65100;strokeWidth=1.5;fillColor=#FF9800;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-112">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="150" y="2365" as="sourcePoint" />
+            <mxPoint x="10" y="2120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-132" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-119" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#E65100;strokeWidth=1.5;fillColor=#FF9800;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-113">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="250" y="2365" as="sourcePoint" />
+            <mxPoint x="430" y="2120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-133" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-112" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#1B5E20;strokeWidth=1.5;fillColor=#388E3C;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-105">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="10" y="2120" as="sourcePoint" />
+            <mxPoint x="65" y="1935" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-134" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-112" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#1B5E20;strokeWidth=1.5;fillColor=#388E3C;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-107">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="130" y="2120" as="sourcePoint" />
+            <mxPoint x="385" y="1935" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-135" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-113" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#1B5E20;strokeWidth=1.5;fillColor=#388E3C;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-107">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="430" y="2120" as="sourcePoint" />
+            <mxPoint x="385" y="1935" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-136" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-113" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#1B5E20;strokeWidth=1.5;fillColor=#388E3C;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-108">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="310" y="2120" as="sourcePoint" />
+            <mxPoint x="65" y="2000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-137" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-105" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#BF360C;strokeWidth=1.5;fillColor=#F4511E;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-101">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="65" y="1890" as="sourcePoint" />
+            <mxPoint y="1765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-138" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-107" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#BF360C;strokeWidth=1.5;fillColor=#F4511E;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-102">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="385" y="1890" as="sourcePoint" />
+            <mxPoint x="500" y="1765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-139" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-104" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;strokeColor=#BF360C;strokeWidth=1.5;fillColor=#F4511E;arcSize=8;" target="Ccayi0Yh_9vqlj1nQ4zS-102">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="-95" y="1890" as="sourcePoint" />
+            <mxPoint x="500" y="1765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-140" edge="1" parent="1" source="Ccayi0Yh_9vqlj1nQ4zS-102" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;strokeColor=#BF360C;strokeWidth=1.5;fillColor=#F4511E;arcSize=8;dashed=1;dashPattern=6 4;" target="Ccayi0Yh_9vqlj1nQ4zS-104">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="500" y="1765" as="sourcePoint" />
+            <mxPoint x="-95" y="1890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-141" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A237E;strokeColor=#0D1445;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="210" width="900" x="175" y="3340" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-142" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF6;strokeColor=#1A237E;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1A237E;align=center;verticalAlign=middle;" value="📊 大屏看板&lt;div style=&quot;font-size:13px;color:#3949AB;&quot;&gt;综合监控 / 产线状态 / 数据看板&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="300" x="230" y="3437.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-143" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF6;strokeColor=#1A237E;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1A237E;align=center;verticalAlign=middle;" value="🌐 Web管理后台&lt;div style=&quot;font-size:13px;color:#3949AB;&quot;&gt;参数管理 / 报表查询 / 系统配置&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="300" x="730" y="3437.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-144" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BF360C;strokeColor=#751F06;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="250" width="895" x="175" y="3660" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-145" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📝 参数管理" vertex="1">
+          <mxGeometry height="45" width="130" x="240" y="3760" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-146" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📈 实时监控" vertex="1">
+          <mxGeometry height="45" width="130" x="400" y="3760" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-147" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="🔌 接口服务" vertex="1">
+          <mxGeometry height="45" width="130" x="560" y="3760" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-148" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📊 统计分析" vertex="1">
+          <mxGeometry height="45" width="130" x="720" y="3760" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-149" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📋 数据对比" vertex="1">
+          <mxGeometry height="45" width="130" x="400" y="3840" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-150" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="🔐 权限管理" vertex="1">
+          <mxGeometry height="45" width="130" x="880" y="3760" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-151" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE9E7;strokeColor=#BF360C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="📨 消息推送" vertex="1">
+          <mxGeometry height="45" width="130" x="720" y="3840" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-152" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B5E20;strokeColor=#0B3010;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="180" width="900" x="180" y="4010" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-153" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#1B5E20;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1B5E20;align=center;verticalAlign=middle;" value="⚡ 实时数据库&lt;div style=&quot;font-size:13px;color:#388E3C;&quot;&gt;时序数据存储&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="290" y="4090" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-154" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#1B5E20;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#1B5E20;align=center;verticalAlign=middle;" value="🗄️ 关系型数据库&lt;div style=&quot;font-size:13px;color:#388E3C;&quot;&gt;业务数据存储&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="710" y="4090" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-155" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E65100;strokeColor=#8C2F00;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="270" width="900" x="190" y="4340" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-156" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="OPC UA" vertex="1">
+          <mxGeometry height="40" width="110" x="250" y="4530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-157" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="Modbus" vertex="1">
+          <mxGeometry height="40" width="110" x="410" y="4530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-158" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="S7" vertex="1">
+          <mxGeometry height="40" width="110" x="700" y="4530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-159" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;align=center;verticalAlign=middle;" value="TCP/IP" vertex="1">
+          <mxGeometry height="40" width="110" x="880" y="4530" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-160" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;strokeWidth=2.5;arcSize=8;shadow=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#4E1A0A;fontStyle=1;align=center;verticalAlign=middle;" value="🔁 多协议数据采集网关" vertex="1">
+          <mxGeometry height="45" width="220" x="550" y="4450" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-161" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4A148C;strokeColor=#2C0054;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="210" width="960" x="155" y="4730" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-162" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="🔘 PLC控制器" vertex="1">
+          <mxGeometry height="45" width="130" x="205" y="4850" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-163" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="⚡ 变频器" vertex="1">
+          <mxGeometry height="45" width="130" x="385" y="4850" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-164" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="📡 传感器" vertex="1">
+          <mxGeometry height="45" width="130" x="565" y="4850" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-165" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="📟 智能仪表" vertex="1">
+          <mxGeometry height="45" width="130" x="745" y="4850" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-166" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#4A148C;strokeWidth=1.5;arcSize=8;shadow=0;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;fontSize=18;fontColor=#2C0054;align=center;verticalAlign=middle;" value="📷 工业相机" vertex="1">
+          <mxGeometry height="45" width="130" x="925" y="4850" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-183" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(255, 255, 255); font-family: Verdana; font-size: 28px; font-weight: 700;&quot;&gt;🖥️ 展示层&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="890" x="180" y="3350" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-184" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(255, 255, 255); font-family: Verdana; font-size: 28px; font-weight: 700;&quot;&gt;⚙️ 服务层&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="890" x="190" y="3670" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-185" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(255, 255, 255); font-family: Verdana; font-size: 28px; font-weight: 700;&quot;&gt;💾 数据层&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="900" x="180" y="4010" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-186" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(255, 255, 255); font-family: Verdana; font-size: 28px; font-weight: 700;&quot;&gt;📡 采集层&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="900" x="190" y="4350" as="geometry" />
+        </mxCell>
+        <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-188" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(255, 255, 255); font-family: Verdana; font-size: 28px; font-weight: 700;&quot;&gt;🔌 设备层&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="955" x="155" y="4740" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="NvNiEq3kPO0Jsn8X78ng" name="导出专用">
-    <mxGraphModel dx="1230" dy="-493" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2175" dy="26" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
