@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="软件设计师-中级" id="3ezVqw3bDzG4MMzJYqpZ">
-    <mxGraphModel dx="1664" dy="2083" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="673" dy="1539" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -335,6 +335,84 @@
         </mxCell>
         <mxCell id="Io9zlTEqxyGBd-csv-pg-6" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;指令译码器（ID）&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;指令包含操作码和地址码两部分，为了能执行任何给定的指令，必须对操作码进行分析，以便识别所完成的操作。指令译码器就是对指令中的操作码字段进行分析解释，识别该指令规定的操作，向操作控制器发出具体的控制信号，控制各部件工作，完成所需的功能。&lt;/p&gt;" vertex="1">
           <mxGeometry height="150" width="260" x="1090" y="-584" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-5" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=0;right=0;fillColor=none;direction=north;" value="" vertex="1">
+          <mxGeometry height="40" width="100" x="240" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="42" vertex="1">
+          <mxGeometry height="35" width="100" x="240" y="1135" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-7" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=0;right=0;fillColor=none;direction=north;" value="" vertex="1">
+          <mxGeometry height="40" width="100" x="250" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="21" vertex="1">
+          <mxGeometry height="35" width="100" x="250" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-10" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=0;right=0;fillColor=none;direction=north;" value="" vertex="1">
+          <mxGeometry height="40" width="100" x="260" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="10" vertex="1">
+          <mxGeometry height="35" width="100" x="260" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-12" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=0;right=0;fillColor=none;direction=north;" value="" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5" vertex="1">
+          <mxGeometry height="35" width="100" x="270" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-15" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=0;right=0;fillColor=none;direction=north;" value="" vertex="1">
+          <mxGeometry height="40" width="100" x="280" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="35" width="100" x="280" y="1295" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-17" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;bottom=0;right=0;fillColor=none;direction=north;" value="" vertex="1">
+          <mxGeometry height="40" width="100" x="289.91" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="35" width="100" x="289.91" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="1370" as="sourcePoint" />
+            <mxPoint x="440" y="1140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="35" width="80" x="380" y="1332.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0" vertex="1">
+          <mxGeometry height="35" width="80" x="380" y="1292.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="35" width="80" x="380" y="1252.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0" vertex="1">
+          <mxGeometry height="35" width="80" x="380" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="35" width="80" x="380" y="1172.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0" vertex="1">
+          <mxGeometry height="35" width="80" x="380" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="35" width="80" x="180" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="35" width="80" x="190" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="35" width="80" x="200" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="35" width="80" x="209.91" y="1252.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="35" width="80" x="220" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="c741gWzG9X4rB69FvQ2k-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2" vertex="1">
+          <mxGeometry height="35" width="80" x="230" y="1330" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
