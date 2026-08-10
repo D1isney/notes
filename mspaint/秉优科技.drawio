@@ -2993,11 +2993,29 @@
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;工艺管理模块&lt;/div&gt;&lt;div&gt;（工艺路线/工序参数/物料消耗标准）&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="220" x="-385" y="6720" as="geometry" />
         </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-11" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="订单管理模块&lt;div&gt;（生产订单新增/修改/删除/进度跟踪）&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="220" x="-385" y="6870" as="geometry" />
         </mxCell>
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="提供产品BOM与工艺基础数据" vertex="1">
           <mxGeometry height="30" width="167" x="-270" y="6665" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="工艺指导" vertex="1">
+          <mxGeometry height="30" width="167" x="-320" y="6810" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="166" width="370" x="-460" y="7020" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="任务管理模块" vertex="1">
+          <mxGeometry height="30" width="330" x="-440" y="7030" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="订单组批&lt;div&gt;（合并排产）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="90" x="-440" y="7080" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="套料优化" vertex="1">
+          <mxGeometry height="40" width="90" x="-310" y="7080" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
