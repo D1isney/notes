@@ -3002,20 +3002,79 @@
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="提供产品BOM与工艺基础数据" vertex="1">
           <mxGeometry height="30" width="167" x="-270" y="6665" as="geometry" />
         </mxCell>
-        <mxCell id="wbTFsq-s8K0d1IE2CPtr-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="工艺指导" vertex="1">
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="工艺参数" vertex="1">
           <mxGeometry height="30" width="167" x="-320" y="6810" as="geometry" />
         </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-19" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="166" width="370" x="-460" y="7020" as="geometry" />
+          <mxGeometry height="130" width="510" x="-530" y="7030" as="geometry" />
         </mxCell>
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="任务管理模块" vertex="1">
-          <mxGeometry height="30" width="330" x="-440" y="7030" as="geometry" />
+          <mxGeometry height="30" width="380" x="-460" y="7040" as="geometry" />
         </mxCell>
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="订单组批&lt;div&gt;（合并排产）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="90" x="-440" y="7080" as="geometry" />
+          <mxGeometry height="40" width="90" x="-510" y="7090" as="geometry" />
         </mxCell>
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="套料优化" vertex="1">
-          <mxGeometry height="40" width="90" x="-310" y="7080" as="geometry" />
+          <mxGeometry height="40" width="90" x="-390" y="7090" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="套料次序下发" vertex="1">
+          <mxGeometry height="40" width="90" x="-270" y="7090" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="打孔切割" vertex="1">
+          <mxGeometry height="40" width="90" x="-150" y="7090" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="订单需求" vertex="1">
+          <mxGeometry height="30" width="167" x="-320" y="6960" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-24" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-25" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-26" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="智能生产线切割下料" vertex="1">
+          <mxGeometry height="60" width="175" x="-362.5" y="7250" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="切割指令" vertex="1">
+          <mxGeometry height="30" width="167" x="-320" y="7190" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-28" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="原料仓管理&lt;div&gt;（备料/余料）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="-535" y="7390" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-29" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="缓存仓管控&lt;div&gt;（取料调度/齐套出库）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="-345" y="7390" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-30" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="产线组对焊接" vertex="1">
+          <mxGeometry height="60" width="140" x="-155" y="7390" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-32" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-31">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-275" y="7630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="日志信息模块&lt;div&gt;（操作日志/系统日志）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="-345" y="7568" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;外部系统对接&lt;/div&gt;&lt;div&gt;（WCS/WMS/ERP数据共享）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="205" x="-377.5" y="7710" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="生产数据回传" vertex="1">
+          <mxGeometry height="30" width="167" x="-317" y="7520" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
