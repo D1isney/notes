@@ -2987,8 +2987,17 @@
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="产品管理模块&lt;div&gt;（BOM/工艺/产品维护）&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="175" x="-362.5" y="6580" as="geometry" />
         </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-7" edge="1" parent="1" source="wbTFsq-s8K0d1IE2CPtr-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wbTFsq-s8K0d1IE2CPtr-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wbTFsq-s8K0d1IE2CPtr-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;工艺管理模块&lt;/div&gt;&lt;div&gt;（工艺路线/工序参数/物料消耗标准）&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="220" x="-385" y="6720" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="订单管理模块&lt;div&gt;（生产订单新增/修改/删除/进度跟踪）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="-385" y="6870" as="geometry" />
+        </mxCell>
+        <mxCell id="wbTFsq-s8K0d1IE2CPtr-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="提供产品BOM与工艺基础数据" vertex="1">
+          <mxGeometry height="30" width="167" x="-270" y="6665" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
