@@ -2680,10 +2680,16 @@
     </mxGraphModel>
   </diagram>
   <diagram id="_K7wGyV2NT4t8s2TIByy" name="支架生产线">
-    <mxGraphModel dx="1802" dy="-633" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3184" dy="126" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-20" edge="1" parent="1" source="WkBcfkQYU4OvrIvBI5pj-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="WkBcfkQYU4OvrIvBI5pj-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="265" width="790" x="-507" y="8200" as="geometry" />
+        </mxCell>
         <mxCell id="Ccayi0Yh_9vqlj1nQ4zS-141" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A237E;strokeColor=#0D1445;strokeWidth=2;arcSize=8;shadow=1;fontFamily=Verdana;fontSize=28;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" value="·" vertex="1">
           <mxGeometry height="210" width="900" x="155" y="3230" as="geometry" />
         </mxCell>
@@ -3270,32 +3276,56 @@
         <mxCell id="7mFmj2LijfdpntYVXetJ-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E7C2D9;strokeColor=none;fontSize=24;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;打孔切割&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="150" x="680" y="7150" as="geometry" />
         </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-17" edge="1" parent="1" source="WkBcfkQYU4OvrIvBI5pj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="WkBcfkQYU4OvrIvBI5pj-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="WkBcfkQYU4OvrIvBI5pj-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;服务端软件架构分层图&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="410" x="-317" y="7880" as="geometry" />
         </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-18" edge="1" parent="1" source="WkBcfkQYU4OvrIvBI5pj-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WkBcfkQYU4OvrIvBI5pj-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="WkBcfkQYU4OvrIvBI5pj-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;接入层（Controller / API）&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;RESTFul API接口、参数校验、身份认证、跨域处理&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="400" x="-312" y="8020" as="geometry" />
+          <mxGeometry height="80" width="400" x="-312" y="8030" as="geometry" />
         </mxCell>
         <mxCell id="WkBcfkQYU4OvrIvBI5pj-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=18;" value="业务逻辑层" vertex="1">
-          <mxGeometry height="30" width="170" x="-210" y="8180" as="geometry" />
+          <mxGeometry height="30" width="170" x="-207" y="8215" as="geometry" />
         </mxCell>
-        <mxCell id="WkBcfkQYU4OvrIvBI5pj-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="用户管理模块" vertex="1">
-          <mxGeometry height="60" width="120" x="-489" y="8250" as="geometry" />
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="用户管理模块" vertex="1">
+          <mxGeometry height="60" width="139" x="-495.5" y="8285" as="geometry" />
         </mxCell>
-        <mxCell id="WkBcfkQYU4OvrIvBI5pj-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="产品管理模块" vertex="1">
-          <mxGeometry height="60" width="120" x="-337" y="8250" as="geometry" />
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="产品管理模块" vertex="1">
+          <mxGeometry height="60" width="139" x="-339" y="8285" as="geometry" />
         </mxCell>
-        <mxCell id="WkBcfkQYU4OvrIvBI5pj-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="工艺参数管理" vertex="1">
-          <mxGeometry height="60" width="120" x="-185" y="8250" as="geometry" />
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="工艺参数管理" vertex="1">
+          <mxGeometry height="60" width="139" x="-182" y="8285" as="geometry" />
         </mxCell>
-        <mxCell id="WkBcfkQYU4OvrIvBI5pj-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="任务管理模块" vertex="1">
-          <mxGeometry height="60" width="120" x="-33" y="8250" as="geometry" />
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="任务管理模块" vertex="1">
+          <mxGeometry height="60" width="139" x="-25" y="8285" as="geometry" />
         </mxCell>
-        <mxCell id="WkBcfkQYU4OvrIvBI5pj-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="权限管理模块" vertex="1">
-          <mxGeometry height="60" width="120" x="119" y="8250" as="geometry" />
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="权限管理模块" vertex="1">
+          <mxGeometry height="60" width="139" x="132" y="8285" as="geometry" />
         </mxCell>
-        <mxCell id="WkBcfkQYU4OvrIvBI5pj-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="原料仓管理模块" vertex="1">
-          <mxGeometry height="60" width="120" x="-489" y="8350" as="geometry" />
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="原料仓管理模块" vertex="1">
+          <mxGeometry height="60" width="139" x="-495.5" y="8365" as="geometry" />
+        </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="缓存仓管理模块" vertex="1">
+          <mxGeometry height="60" width="139" x="-339" y="8365" as="geometry" />
+        </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="日志管理模块" vertex="1">
+          <mxGeometry height="60" width="139" x="-182" y="8365" as="geometry" />
+        </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontSize=16;" value="外部接口适配模块" vertex="1">
+          <mxGeometry height="60" width="139" x="-25" y="8365" as="geometry" />
+        </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-22" edge="1" parent="1" source="WkBcfkQYU4OvrIvBI5pj-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="WkBcfkQYU4OvrIvBI5pj-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;数据访问层（DAO/ Repository）&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;MyBatis-Plus、JPA、数据实体映射、SQL执行&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="400" x="-312" y="8580" as="geometry" />
+        </mxCell>
+        <mxCell id="WkBcfkQYU4OvrIvBI5pj-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;数据存储层（Database）&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;MySQL&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="400" x="-312" y="8740" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
