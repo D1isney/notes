@@ -2680,7 +2680,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="_K7wGyV2NT4t8s2TIByy" name="支架生产线">
-    <mxGraphModel dx="5189" dy="774" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2832" dy="-521" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3917,6 +3917,63 @@
         </mxCell>
         <mxCell id="r0Tu18RUAcwP-e51LcwB-134" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="n" vertex="1">
           <mxGeometry height="30" width="60" x="-1201" y="10850" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-11" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="DzPFdiGGd1jmSVoShqLs-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-16" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="DzPFdiGGd1jmSVoShqLs-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="用户名/部门/姓名/手机/邮箱/角色" vertex="1">
+          <mxGeometry height="120" width="340" x="-640" y="11120" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="前端表单输入" vertex="1">
+          <mxGeometry height="30" width="100" x="-640" y="11090" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="用户名/姓名/部门/状态/角色" vertex="1">
+          <mxGeometry height="120" width="340" x="-640" y="11390" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="查询条件输入" vertex="1">
+          <mxGeometry height="30" width="100" x="-640" y="11360" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="当前密码/新密码" vertex="1">
+          <mxGeometry height="120" width="340" x="-640" y="11610" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="密码输入" vertex="1">
+          <mxGeometry height="30" width="100" x="-640" y="11580" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="部门名称/上级部门" vertex="1">
+          <mxGeometry height="120" width="340" x="-640" y="11850" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="部门表单输入" vertex="1">
+          <mxGeometry height="30" width="100" x="-640" y="11820" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="生成临时密码" vertex="1">
+          <mxGeometry height="60" width="120" x="-20" y="11090" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-13" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="DzPFdiGGd1jmSVoShqLs-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-300" y="11150" as="sourcePoint" />
+            <mxPoint x="20" y="11150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="管理员重置" vertex="1">
+          <mxGeometry height="30" width="80" x="-180" y="11135" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="逻辑删除&lt;div&gt;保留删除标记&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-20" y="11210" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-18" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="DzPFdiGGd1jmSVoShqLs-17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-300" y="11210" as="sourcePoint" />
+            <mxPoint x="-20" y="11210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="删除操作" vertex="1">
+          <mxGeometry height="30" width="60" x="-170" y="11195" as="geometry" />
+        </mxCell>
+        <mxCell id="DzPFdiGGd1jmSVoShqLs-20" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="校验唯一性" vertex="1">
+          <mxGeometry height="90" width="110" x="-180" y="11330" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
