@@ -2680,12 +2680,12 @@
     </mxGraphModel>
   </diagram>
   <diagram id="_K7wGyV2NT4t8s2TIByy" name="支架生产线">
-    <mxGraphModel dx="3318" dy="-255" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2462" dy="-725" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="DzPFdiGGd1jmSVoShqLs-73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="1240" width="320" x="170" y="11030" as="geometry" />
+          <mxGeometry height="1240" width="520" x="170" y="11030" as="geometry" />
         </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-71" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
           <mxGeometry height="1240" width="360" x="-230" y="11030" as="geometry" />
@@ -4028,11 +4028,25 @@
         <mxCell id="DzPFdiGGd1jmSVoShqLs-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="修改操作" vertex="1">
           <mxGeometry height="30" width="60" x="-210" y="11195" as="geometry" />
         </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-2" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="临时密码 -&amp;gt; 通知用户/数据库暂存" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="11090" as="geometry" />
         </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-3" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="11255" />
+              <mxPoint x="500" y="11650.03" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="逻辑删除标记&lt;div&gt;-&amp;gt; 用户表 is_deleted = true&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="180" x="280" y="11225" as="geometry" />
+        </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-4" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="用户数据持久化&lt;div&gt;-&amp;gt; 用户表&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="11330" as="geometry" />
@@ -4045,6 +4059,9 @@
         </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="唯一" vertex="1">
           <mxGeometry height="30" width="60" y="11297" as="geometry" />
+        </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-5" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="错误提示&lt;div&gt;-&amp;gt; 前端反馈&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="11410" as="geometry" />
@@ -4075,6 +4092,9 @@
         <mxCell id="DzPFdiGGd1jmSVoShqLs-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="多维组合检索" vertex="1">
           <mxGeometry height="60" width="120" x="-70" y="11530" as="geometry" />
         </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-6" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="分页用户列表&lt;div&gt;-&amp;gt; 前端展示&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="11530" as="geometry" />
         </mxCell>
@@ -4096,6 +4116,9 @@
         <mxCell id="DzPFdiGGd1jmSVoShqLs-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="错误" vertex="1">
           <mxGeometry height="30" width="60" x="140" y="11743" as="geometry" />
         </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-7" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="修改密码结果&lt;div&gt;-&amp;gt; 用户表 password更新&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="11810" as="geometry" />
         </mxCell>
@@ -4114,11 +4137,20 @@
         <mxCell id="DzPFdiGGd1jmSVoShqLs-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="部门树构建" vertex="1">
           <mxGeometry height="60" width="120" x="-70" y="11960" as="geometry" />
         </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-8" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="部门树JSON&lt;div&gt;-&amp;gt; 前端渲染&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="11960" as="geometry" />
         </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-10" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="部门删除标记&lt;div&gt;-&amp;gt; 部门表&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="12190" as="geometry" />
+        </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-9" edge="1" parent="1" source="DzPFdiGGd1jmSVoShqLs-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FaBSyBzlY4QYKHeu6DNN-1">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="部门数据持久化&lt;div&gt;-&amp;gt; 部门表&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="12115" as="geometry" />
@@ -4161,6 +4193,9 @@
         </mxCell>
         <mxCell id="DzPFdiGGd1jmSVoShqLs-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;" value="处理层" vertex="1">
           <mxGeometry height="30" width="60" x="-200" y="11030" as="geometry" />
+        </mxCell>
+        <mxCell id="FaBSyBzlY4QYKHeu6DNN-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="操作日志&lt;div&gt;-&amp;gt; 日志表&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="11620" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
