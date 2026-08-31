@@ -4739,7 +4739,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="NvNiEq3kPO0Jsn8X78ng" name="导出专用">
-    <mxGraphModel dx="4040" dy="2220" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3655" dy="1554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4747,7 +4747,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="开始" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="390" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="40" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-3" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-8">
           <mxGeometry relative="1" as="geometry" />
@@ -4759,37 +4759,37 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="风机检测系统&lt;div&gt;（CMS / SCADA）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="510" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="160" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-7" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="导出数据文件&lt;div&gt;（txt）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="705" y="620" as="geometry" />
+          <mxGeometry height="60" width="120" x="315" y="270" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-9" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="智能风机健康预警系统" vertex="1">
-          <mxGeometry height="60" width="160" x="775" y="740" as="geometry" />
+          <mxGeometry height="60" width="160" x="385" y="390" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-11" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="导出数据文件&lt;div&gt;（xlsx）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="885" y="620" as="geometry" />
+          <mxGeometry height="60" width="120" x="495" y="270" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-13" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="QsvIXAvVDWJzV9hWrzB6-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="RESTFUL API&lt;div&gt;（保留）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="1059" y="620" as="geometry" />
+          <mxGeometry height="60" width="120" x="669" y="270" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-15" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据校验&lt;div&gt;数据归档存储&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="840" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="490" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-17" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-24">
           <mxGeometry relative="1" as="geometry" />
@@ -4807,49 +4807,49 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="数据清洗" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="950" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="600" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-23" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QsvIXAvVDWJzV9hWrzB6-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="缺失值处理&lt;div&gt;删除/插值/填充&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="455" y="1090" as="geometry" />
+          <mxGeometry height="60" width="120" x="65" y="740" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-25" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QsvIXAvVDWJzV9hWrzB6-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="异常尖峰检测&lt;div&gt;3σ法/IQR/孤立森林&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="625" y="1090" as="geometry" />
+          <mxGeometry height="60" width="120" x="235" y="740" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-27" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;重复时间戳处理&lt;/div&gt;&lt;div&gt;合并/删除/取平均&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="1090" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="740" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-29" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;" value="无效工况剔除&lt;div&gt;停机/启停/限功率&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="965" y="1090" as="geometry" />
+          <mxGeometry height="60" width="120" x="575" y="740" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-31" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QsvIXAvVDWJzV9hWrzB6-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="噪声滤波&lt;div&gt;平滑/去趋势&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="1135" y="1090" as="geometry" />
+          <mxGeometry height="60" width="120" x="745" y="740" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-33" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-36">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="特征数据集" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="1240" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="890" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-35" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-39">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="双重异常检测&lt;div&gt;自编码器重构误差 / 孤立森林异常评分&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="240" x="735" y="1350" as="geometry" />
+          <mxGeometry height="60" width="240" x="345" y="1000" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-37" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-41">
           <mxGeometry relative="1" as="geometry" />
@@ -4858,25 +4858,25 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="健康指标与针对结果回传" vertex="1">
-          <mxGeometry height="60" width="140" x="785" y="1440" as="geometry" />
+          <mxGeometry height="60" width="140" x="395" y="1090" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-40" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-43">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="健康指标构建" vertex="1">
-          <mxGeometry height="60" width="110" x="645" y="1550" as="geometry" />
+          <mxGeometry height="60" width="110" x="255" y="1200" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-42" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-45">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="健康指数HI计算" vertex="1">
-          <mxGeometry height="60" width="110" x="645" y="1650" as="geometry" />
+          <mxGeometry height="60" width="110" x="255" y="1300" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-44" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-59">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="健康等级划分&lt;div&gt;健康/预警/报警/危险&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="110" x="645" y="1750" as="geometry" />
+          <mxGeometry height="60" width="110" x="255" y="1400" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-46" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-53">
           <mxGeometry relative="1" as="geometry" />
@@ -4888,25 +4888,25 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="故障诊断定位" vertex="1">
-          <mxGeometry height="60" width="110" x="975" y="1570" as="geometry" />
+          <mxGeometry height="60" width="110" x="585" y="1220" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-50" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-59">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="故障部位" vertex="1">
-          <mxGeometry height="60" width="110" x="800" y="1750" as="geometry" />
+          <mxGeometry height="60" width="110" x="410" y="1400" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-52" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QsvIXAvVDWJzV9hWrzB6-59">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="故障类型分类&lt;div&gt;轴承/齿轮/轴系/其他&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="110" x="975" y="1750" as="geometry" />
+          <mxGeometry height="60" width="110" x="585" y="1400" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-54" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QsvIXAvVDWJzV9hWrzB6-59">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="严重程度评估" vertex="1">
-          <mxGeometry height="60" width="110" x="1150" y="1750" as="geometry" />
+          <mxGeometry height="60" width="110" x="760" y="1400" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-56" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-63">
           <mxGeometry relative="1" as="geometry" />
@@ -4918,19 +4918,19 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="维护决策生成" vertex="1">
-          <mxGeometry height="60" width="140" x="785" y="1880" as="geometry" />
+          <mxGeometry height="60" width="140" x="395" y="1530" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="维护等级&lt;div&gt;加密检测/安排检查/停机检修&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="175" x="530" y="2010" as="geometry" />
+          <mxGeometry height="60" width="175" x="140" y="1660" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="维护建议&lt;div&gt;检修方式/时间窗口&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="175" x="1005" y="2010" as="geometry" />
+          <mxGeometry height="60" width="175" x="615" y="1660" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-62" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-71">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="备件需求&lt;div&gt;幸好/数量&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="175" x="767.5" y="2010" as="geometry" />
+          <mxGeometry height="60" width="175" x="377.5" y="1660" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-64" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-76">
           <mxGeometry relative="1" as="geometry" />
@@ -4954,31 +4954,31 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="可视化展示" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="2120" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="1770" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-72" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-83">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="时频域特征&lt;div&gt;时域波形/频谱图&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="785" y="2220" as="geometry" />
+          <mxGeometry height="60" width="140" x="395" y="1870" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="数据清洗结果&lt;div&gt;清洗前后对比/异常标记&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="630" y="2220" as="geometry" />
+          <mxGeometry height="60" width="140" x="240" y="1870" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="原始测点数据&lt;div&gt;时序曲线/多测点对比&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="475" y="2220" as="geometry" />
+          <mxGeometry height="60" width="140" x="85" y="1870" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="首页总览&lt;div&gt;风机状态/报警统计&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="320" y="2220" as="geometry" />
+          <mxGeometry height="60" width="140" x="-70" y="1870" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="健康指标&lt;div&gt;仪表盘/趋势图/对比图&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="940" y="2220" as="geometry" />
+          <mxGeometry height="60" width="140" x="550" y="1870" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="故障诊断&lt;div&gt;故障部位/类型/严重度&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="1095" y="2220" as="geometry" />
+          <mxGeometry height="60" width="140" x="705" y="1870" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="维护决策&lt;div&gt;风险矩阵/建议/备件清单&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="140" x="1250" y="2220" as="geometry" />
+          <mxGeometry height="60" width="140" x="860" y="1870" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-80" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-85">
           <mxGeometry relative="1" as="geometry" />
@@ -4990,22 +4990,22 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Excel报告导出" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="2340" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="1990" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-84" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="结束" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="2550" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="2200" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-85" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="单台风机诊断报告" vertex="1">
-          <mxGeometry height="60" width="120" x="630" y="2440" as="geometry" />
+          <mxGeometry height="60" width="120" x="240" y="2090" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-86" edge="1" parent="1" source="QsvIXAvVDWJzV9hWrzB6-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="QsvIXAvVDWJzV9hWrzB6-84">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-87" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="风场健康日报" vertex="1">
-          <mxGeometry height="60" width="120" x="795" y="2440" as="geometry" />
+          <mxGeometry height="60" width="120" x="405" y="2090" as="geometry" />
         </mxCell>
         <mxCell id="QsvIXAvVDWJzV9hWrzB6-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="月度健康报告" vertex="1">
-          <mxGeometry height="60" width="120" x="960" y="2440" as="geometry" />
+          <mxGeometry height="60" width="120" x="570" y="2090" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
