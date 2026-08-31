@@ -4751,11 +4751,23 @@
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-9" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="-PRvC3f6spW5Yt6bw0SN-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-13" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-PRvC3f6spW5Yt6bw0SN-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="风机检测系统&lt;div&gt;（CMS / SCADA）&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="90" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="-PRvC3f6spW5Yt6bw0SN-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="导出数据文件&lt;div&gt;（txt / xlsx）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="90" y="270" as="geometry" />
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-11" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="-PRvC3f6spW5Yt6bw0SN-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="导出数据文件（txt）" vertex="1">
+          <mxGeometry height="60" width="120" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="智能风机健康预警系统" vertex="1">
+          <mxGeometry height="60" width="160" x="70" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="导出数据文件（xlsx）" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="270" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
