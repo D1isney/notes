@@ -4808,20 +4808,38 @@
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="数据清洗" vertex="1">
           <mxGeometry height="60" width="120" x="90" y="600" as="geometry" />
         </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-39" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-PRvC3f6spW5Yt6bw0SN-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="缺失值处理&lt;div&gt;删除/插值/填充&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="-250" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-40" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-PRvC3f6spW5Yt6bw0SN-33">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="异常尖峰检测&lt;div&gt;3σ法/IQR/孤立森林&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="-80" y="740" as="geometry" />
         </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-34" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="-PRvC3f6spW5Yt6bw0SN-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;重复时间戳处理&lt;/div&gt;&lt;div&gt;合并/删除/取平均&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="90" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-41" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="-PRvC3f6spW5Yt6bw0SN-33">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;" value="无效工况剔除&lt;div&gt;停机/启停/限功率&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="260" y="740" as="geometry" />
         </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-42" edge="1" parent="1" source="-PRvC3f6spW5Yt6bw0SN-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-PRvC3f6spW5Yt6bw0SN-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="-PRvC3f6spW5Yt6bw0SN-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="噪声滤波&lt;div&gt;平滑/去趋势&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="430" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="-PRvC3f6spW5Yt6bw0SN-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="特征数据集" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="890" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
