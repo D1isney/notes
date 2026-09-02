@@ -5104,6 +5104,30 @@
         <mxCell id="lALCPEnfJVz77_zHqn0p-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;产品管理模块数据流图&lt;/span&gt;" vertex="1">
           <mxGeometry height="50" width="990" x="1260" y="343" as="geometry" />
         </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="372" width="910" x="1310" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-32" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;产品基本信息&lt;/font&gt;" vertex="1">
+          <mxGeometry height="242" width="240" x="1360" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-33" parent="lALCPEnfJVz77_zHqn0p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=20;" value="&amp;nbsp;- 产品编码" vertex="1">
+          <mxGeometry height="36" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-37" parent="lALCPEnfJVz77_zHqn0p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=20;" value="&amp;nbsp;- 产品名称" vertex="1">
+          <mxGeometry height="36" width="240" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-38" parent="lALCPEnfJVz77_zHqn0p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=20;" value="&amp;nbsp;- 产品类型" vertex="1">
+          <mxGeometry height="36" width="240" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-39" parent="lALCPEnfJVz77_zHqn0p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=20;" value="&amp;nbsp;- 规格参数" vertex="1">
+          <mxGeometry height="36" width="240" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-40" parent="lALCPEnfJVz77_zHqn0p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=20;" value="&amp;nbsp;- 单件重量" vertex="1">
+          <mxGeometry height="36" width="240" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="lALCPEnfJVz77_zHqn0p-41" parent="lALCPEnfJVz77_zHqn0p-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=20;" value="&amp;nbsp;- 单件长度" vertex="1">
+          <mxGeometry height="36" width="240" y="206" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
