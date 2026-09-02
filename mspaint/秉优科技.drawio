@@ -4662,8 +4662,17 @@
             <mxPoint x="1466" y="11190" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="C5V9qGRCY9r5gmEhwMYZ-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;dashed=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="完工回传" vertex="1">
-          <mxGeometry height="60" width="120" x="1121" y="10840" as="geometry" />
+        <mxCell id="C5V9qGRCY9r5gmEhwMYZ-23" edge="1" parent="1" source="C5V9qGRCY9r5gmEhwMYZ-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="C5V9qGRCY9r5gmEhwMYZ-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C5V9qGRCY9r5gmEhwMYZ-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;dashed=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="产品管理" vertex="1">
+          <mxGeometry height="60" width="120" x="1170" y="10830" as="geometry" />
+        </mxCell>
+        <mxCell id="C5V9qGRCY9r5gmEhwMYZ-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;dashed=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="工艺管理" vertex="1">
+          <mxGeometry height="60" width="120" x="1534" y="10830" as="geometry" />
+        </mxCell>
+        <mxCell id="C5V9qGRCY9r5gmEhwMYZ-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;dashed=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="工艺管理" vertex="1">
+          <mxGeometry height="60" width="120" x="1170" y="10975" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
