@@ -2680,7 +2680,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="_K7wGyV2NT4t8s2TIByy" name="支架生产线">
-    <mxGraphModel dx="2832" dy="-521" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3318" dy="-255" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -5574,13 +5574,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="工艺" vertex="1">
-          <mxGeometry height="60" width="120" x="-770" y="14960" as="geometry" />
+          <mxGeometry height="60" width="120" x="-750" y="14960" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-32" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=classic;endFill=1;startArrow=none;startFill=0;" target="VX9WoeBwgnaMijZpwUrM-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="工艺管理" vertex="1">
-          <mxGeometry height="60" width="120" x="-770" y="14810" as="geometry" />
+          <mxGeometry height="60" width="120" x="-750" y="14810" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="工艺路线" vertex="1">
           <mxGeometry height="60" width="120" x="-500" y="14960" as="geometry" />
@@ -5590,7 +5590,7 @@
             <mxPoint x="-270" y="14990" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="VX9WoeBwgnaMijZpwUrM-19" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;">
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-19" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endArrow=none;endFill=0;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-210" y="15130" as="sourcePoint" />
             <mxPoint x="-210" y="15020" as="targetPoint" />
@@ -5620,7 +5620,10 @@
           <mxGeometry height="60" width="120" x="-30" y="14960" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="任务（工单）" vertex="1">
-          <mxGeometry height="60" width="120" x="-30" y="15110" as="geometry" />
+          <mxGeometry height="60" width="120" x="-30" y="15130" as="geometry" />
+        </mxCell>
+        <mxCell id="oxo1x0euxHLdnXcV4EXy-10" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="oxo1x0euxHLdnXcV4EXy-9">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="缓存仓" vertex="1">
           <mxGeometry height="60" width="120" x="220" y="14960" as="geometry" />
@@ -5632,7 +5635,7 @@
           <mxGeometry height="30" width="60" x="-355" y="14960" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="存放" vertex="1">
-          <mxGeometry height="30" width="60" x="-210" y="15060" as="geometry" />
+          <mxGeometry height="30" width="60" x="-210" y="15070" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="组成" vertex="1">
           <mxGeometry height="30" width="60" x="-120" y="14960" as="geometry" />
@@ -5644,7 +5647,7 @@
           <mxGeometry height="30" width="60" x="130" y="14960" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="管理" vertex="1">
-          <mxGeometry height="30" width="60" x="-710" y="14900" as="geometry" />
+          <mxGeometry height="30" width="60" x="-690" y="14900" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-37" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;" target="C5V9qGRCY9r5gmEhwMYZ-21">
           <mxGeometry relative="1" as="geometry" />
@@ -5666,6 +5669,15 @@
         </mxCell>
         <mxCell id="oxo1x0euxHLdnXcV4EXy-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="产品" vertex="1">
           <mxGeometry height="60" width="120" x="-267" y="14820" as="geometry" />
+        </mxCell>
+        <mxCell id="oxo1x0euxHLdnXcV4EXy-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="成品" vertex="1">
+          <mxGeometry height="60" width="120" x="450" y="14960" as="geometry" />
+        </mxCell>
+        <mxCell id="oxo1x0euxHLdnXcV4EXy-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="组成" vertex="1">
+          <mxGeometry height="30" width="60" x="-210" y="14905" as="geometry" />
+        </mxCell>
+        <mxCell id="oxo1x0euxHLdnXcV4EXy-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="焊接" vertex="1">
+          <mxGeometry height="30" width="60" x="365" y="14960" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
