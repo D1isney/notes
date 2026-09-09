@@ -5576,8 +5576,11 @@
         <mxCell id="VX9WoeBwgnaMijZpwUrM-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="工艺" vertex="1">
           <mxGeometry height="60" width="120" x="-770" y="14960" as="geometry" />
         </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-32" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=classic;endFill=1;startArrow=none;startFill=0;" target="VX9WoeBwgnaMijZpwUrM-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="工艺管理" vertex="1">
-          <mxGeometry height="60" width="120" x="-770" y="14840" as="geometry" />
+          <mxGeometry height="60" width="120" x="-770" y="14810" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="工艺路线" vertex="1">
           <mxGeometry height="60" width="120" x="-500" y="14960" as="geometry" />
@@ -5591,6 +5594,9 @@
         <mxCell id="VX9WoeBwgnaMijZpwUrM-19" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="VX9WoeBwgnaMijZpwUrM-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-28" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" target="VX9WoeBwgnaMijZpwUrM-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="物料" vertex="1">
           <mxGeometry height="60" width="120" x="-270" y="15120" as="geometry" />
         </mxCell>
@@ -5600,20 +5606,32 @@
         <mxCell id="VX9WoeBwgnaMijZpwUrM-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="原料仓" vertex="1">
           <mxGeometry height="60" width="120" x="-270" y="15290" as="geometry" />
         </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-27" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VX9WoeBwgnaMijZpwUrM-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="产品BOM" vertex="1">
-          <mxGeometry height="60" width="120" x="-270" y="14820" as="geometry" />
+          <mxGeometry height="60" width="120" x="-270" y="14810" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-23" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="VX9WoeBwgnaMijZpwUrM-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-25" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VX9WoeBwgnaMijZpwUrM-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-30" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" target="VX9WoeBwgnaMijZpwUrM-12">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="订单" vertex="1">
-          <mxGeometry height="60" width="120" x="-30" y="14880" as="geometry" />
+          <mxGeometry height="60" width="120" x="-30" y="14960" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="任务" vertex="1">
-          <mxGeometry height="60" width="120" x="-30" y="15010" as="geometry" />
+          <mxGeometry height="60" width="120" x="-30" y="15110" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="缓存仓" vertex="1">
-          <mxGeometry height="60" width="120" x="80" y="15190" as="geometry" />
+          <mxGeometry height="60" width="120" x="220" y="14960" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="物料BOM" vertex="1">
-          <mxGeometry height="60" width="120" x="-460" y="15120" as="geometry" />
+          <mxGeometry height="60" width="120" x="-500" y="15120" as="geometry" />
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-14" edge="1" parent="1" source="VX9WoeBwgnaMijZpwUrM-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VX9WoeBwgnaMijZpwUrM-13">
           <mxGeometry relative="1" as="geometry" />
@@ -5629,6 +5647,24 @@
         </mxCell>
         <mxCell id="VX9WoeBwgnaMijZpwUrM-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="存放" vertex="1">
           <mxGeometry height="30" width="60" x="-210" y="15220" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="组成" vertex="1">
+          <mxGeometry height="30" width="60" x="-120" y="14960" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="组成" vertex="1">
+          <mxGeometry height="30" width="60" x="-30" y="15050" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="产品完工" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="14960" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="管理" vertex="1">
+          <mxGeometry height="30" width="60" x="-710" y="14900" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="配置" vertex="1">
+          <mxGeometry height="30" width="60" x="-210" y="14900" as="geometry" />
+        </mxCell>
+        <mxCell id="VX9WoeBwgnaMijZpwUrM-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="配置" vertex="1">
+          <mxGeometry height="30" width="60" x="-355" y="15120" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
