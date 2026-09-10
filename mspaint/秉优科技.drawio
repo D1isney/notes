@@ -6336,7 +6336,31 @@
           <mxGeometry height="4" width="230" x="1015" y="1586" as="geometry" />
         </mxCell>
         <mxCell id="LFnuXBpVZdNkA8PYweIp-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="60" width="120" x="590" y="2050" as="geometry" />
+          <mxGeometry height="240" width="436" x="354" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="知识库1" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="1980" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="AI模型" vertex="1">
+          <mxGeometry height="30" width="60" x="400" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="知识库2" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="2080" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="知识库3" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="1980" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-7" edge="1" parent="1" source="xhYJlMTgrzbrJ4jz9LfS-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="LFnuXBpVZdNkA8PYweIp-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="知识库4" vertex="1">
+          <mxGeometry height="60" width="120" x="1030" y="2040" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="外部知识库" vertex="1">
+          <mxGeometry height="30" width="120" x="1020" y="1995" as="geometry" />
+        </mxCell>
+        <mxCell id="xhYJlMTgrzbrJ4jz9LfS-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="导入" vertex="1">
+          <mxGeometry height="30" width="60" x="880" y="2040" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
