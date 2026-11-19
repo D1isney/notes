@@ -2734,7 +2734,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="_K7wGyV2NT4t8s2TIByy" name="支架生产线">
-    <mxGraphModel dx="4092" dy="171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3068" dy="-392" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6012,6 +6012,45 @@
         </mxCell>
         <mxCell id="DmwS2ZctKYYyhYbOaN_7-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=24;" value="产品信息" vertex="1">
           <mxGeometry height="85" width="160" x="470" y="14820" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-8" edge="1" parent="1" source="lbKCz0cxXRbd__Ake831-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lbKCz0cxXRbd__Ake831-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="工艺路线" vertex="1">
+          <mxGeometry height="60" width="120" x="1038.5" y="15920" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-9" edge="1" parent="1" source="lbKCz0cxXRbd__Ake831-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lbKCz0cxXRbd__Ake831-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="产品" vertex="1">
+          <mxGeometry height="60" width="120" x="1270" y="15920" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-10" edge="1" parent="1" source="lbKCz0cxXRbd__Ake831-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lbKCz0cxXRbd__Ake831-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="产品BOM" vertex="1">
+          <mxGeometry height="60" width="120" x="1540" y="15920" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-11" edge="1" parent="1" source="lbKCz0cxXRbd__Ake831-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lbKCz0cxXRbd__Ake831-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="零件信息" vertex="1">
+          <mxGeometry height="60" width="120" x="1800" y="15920" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-12" edge="1" parent="1" source="lbKCz0cxXRbd__Ake831-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lbKCz0cxXRbd__Ake831-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="订单" vertex="1">
+          <mxGeometry height="60" width="120" x="1150" y="16080" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-13" edge="1" parent="1" source="lbKCz0cxXRbd__Ake831-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lbKCz0cxXRbd__Ake831-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="工单" vertex="1">
+          <mxGeometry height="60" width="120" x="1150" y="16241" as="geometry" />
+        </mxCell>
+        <mxCell id="lbKCz0cxXRbd__Ake831-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="套料" vertex="1">
+          <mxGeometry height="60" width="120" x="1150" y="16401" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
