@@ -2915,7 +2915,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="EloB_lpST3T1LikLpFDC" name="CAS">
-    <mxGraphModel dx="4362" dy="3112" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2832" dy="1817" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3037,6 +3037,9 @@
             <mxPoint x="-230" y="-1010" as="sourcePoint" />
             <mxPoint x="-180" y="-1060" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-52" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="优化&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;限制自旋次数、退化为重量级锁（JDK偏向锁/轻量级锁里的自适应自旋）&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="400" x="-1250" y="-510" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
