@@ -1666,7 +1666,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="EloB_lpST3T1LikLpFDC" name="并发编程">
-    <mxGraphModel dx="4290" dy="2878" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="5012" dy="3274" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2576,6 +2576,20 @@
             <mxGeometry height="510" width="510" x="-2965" y="-210" as="geometry" />
           </mxCell>
         </UserObject>
+        <mxCell id="ZKSqcAis2YRlh8GUEWvV-7" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;" value="1、使用volatile关键字&lt;div&gt;2、使用synchronized同步块&lt;/div&gt;&lt;div&gt;3、使用Atomic类&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="-2815" y="2210" as="geometry" />
+        </mxCell>
+        <mxCell id="ZKSqcAis2YRlh8GUEWvV-8" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-120" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="ZKSqcAis2YRlh8GUEWvV-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-2740" y="2170" as="sourcePoint" />
+            <mxPoint x="-2690" y="2120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZKSqcAis2YRlh8GUEWvV-9" connectable="0" parent="ZKSqcAis2YRlh8GUEWvV-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="解决" vertex="1">
+          <mxGeometry relative="1" x="-0.0225" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
