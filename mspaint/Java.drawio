@@ -1666,28 +1666,28 @@
     </mxGraphModel>
   </diagram>
   <diagram id="EloB_lpST3T1LikLpFDC" name="并发编程">
-    <mxGraphModel dx="9735" dy="5870" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="4290" dy="2878" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="7GaPtW8ktusUBEvUIye9-185" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Note" vertex="1">
-          <mxGeometry height="1030" width="1100" x="-3140" y="-1620" as="geometry" />
+          <mxGeometry height="1030" width="1100" x="-3250" y="370" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-184" parent="1" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.document;dashed=1;fillColor=#e3c800;strokeColor=#B09500;fontColor=#000000;" value="" vertex="1">
-          <mxGeometry height="240" width="470" x="-3030" y="-980" as="geometry" />
+          <mxGeometry height="240" width="470" x="-3140" y="1010" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-13" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=7.5;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="cIN32ZYuQzmDH5V3VIjX-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-7" parent="1" style="shape=note;size=15;spacingLeft=5;html=1;overflow=fill;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;span style=&quot;color: rgb(102, 102, 102); font-size: 17px; text-align: center;&quot;&gt;CAS算法实现的一个重要前提需要取出内存中&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(102, 102, 102), rgb(149, 149, 149)); font-size: 17px; background-color: transparent; text-align: center;&quot;&gt;某时刻的数据&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(102, 102, 102), rgb(149, 149, 149)); font-size: 17px; background-color: transparent; text-align: center;&quot;&gt;并在当下此刻比较并替换，&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(102, 102, 102), rgb(149, 149, 149)); font-size: 17px; text-align: center;&quot;&gt;那么在这个时间差内会导致数据的变化。&lt;/span&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="100" width="380" x="-510" y="229" as="geometry" />
+          <mxGeometry height="100" width="380" x="-1770" y="6669" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-8" parent="1" style="shape=rect;fontStyle=1;html=1;whiteSpace=wrap;align=center;" value="CAS的ABA问题" vertex="1">
-          <mxGeometry height="40" width="140" x="-580" y="380" as="geometry" />
+          <mxGeometry height="40" width="140" x="-1840" y="6820" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-9" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-7" style="rounded=0;endArrow=none;dashed=1;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="cIN32ZYuQzmDH5V3VIjX-8" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-390" y="390" as="targetPoint" />
+            <mxPoint x="-1650" y="6830" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-24" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="问题" vertex="1">
@@ -1696,15 +1696,15 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-12" parent="1" style="shape=note;size=15;spacingLeft=5;html=1;overflow=fill;whiteSpace=wrap;" value="&lt;p style=&quot;text-align: center; margin: 10px 0px 0px 10px;&quot;&gt;&lt;font color=&quot;#666666&quot;&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;比如线程M从内存位置W取出值A，这时N也取出A，N操作后A变成了B，然后N将B又变回A，这时线程M在CAS操作时发现内存中仍然是A，然后M执行成功，M虽然执行成功，但实际上就出现了ABA问题&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="119" width="470" x="-60" y="227" as="geometry" />
+          <mxGeometry height="119" width="470" x="-1320" y="6667" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-14" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;" value="Java1.5开始，JDK的Atomic包里提供了一个类AtomicStampedRefernce来解决ABA问题。这个类的compareAndSet方法的作用是首先检查当前引用是否等于预期引用，并且检查标志stamped是否为预期标志，如果全部一直则继续" vertex="1">
-          <mxGeometry height="140" width="400" x="-560" y="500" as="geometry" />
+          <mxGeometry height="140" width="400" x="-1820" y="6940" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-22" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=-10;entryDy=0;entryPerimeter=0;" target="cIN32ZYuQzmDH5V3VIjX-14" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-460" y="460" as="sourcePoint" />
-            <mxPoint x="-270" y="400" as="targetPoint" />
+            <mxPoint x="-1720" y="6900" as="sourcePoint" />
+            <mxPoint x="-1530" y="6840" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-23" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-22" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="解决" vertex="1">
@@ -1719,27 +1719,27 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-25" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="CAS的循环时间长开销大问题&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;自旋CAS如果长时间不成功，会给CPU带来非常大的执行开销。&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="400" x="-560" y="710" as="geometry" />
+          <mxGeometry height="110" width="400" x="-1820" y="7150" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-26" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-14" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" target="cIN32ZYuQzmDH5V3VIjX-25" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-500" y="430" as="sourcePoint" />
-            <mxPoint x="-360" y="510" as="targetPoint" />
+            <mxPoint x="-1760" y="6870" as="sourcePoint" />
+            <mxPoint x="-1620" y="6950" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-27" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-26" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="问题" vertex="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-29" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="CAS的只能保证一个共享变量的原子操作问题&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;当对一个共享变量进行原子操作，循环CAS可以解决，但是如果是多个共享变量，循环CAS无法解决这个问题。&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="119" width="400" x="10" y="521" as="geometry" />
+          <mxGeometry height="119" width="400" x="-1250" y="6961" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-30" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;" value="&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;font&gt;如果JVM能支持处理器提供的pause指令，那么效率会有一定的提升。&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;font&gt;pause指定的两个作用：&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;font&gt;第一，它可以延迟流水线执行指令，使CPU不会消耗过多的执行资源&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;font&gt;第二，它可以避免在退出循环的时候因内存顺序冲突而引起CPU流水线被清空&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="170" width="400" x="-560" y="890" as="geometry" />
+          <mxGeometry height="170" width="400" x="-1820" y="7330" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-31" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-25" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="cIN32ZYuQzmDH5V3VIjX-30" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-500" y="430" as="sourcePoint" />
-            <mxPoint x="-360" y="510" as="targetPoint" />
+            <mxPoint x="-1760" y="6870" as="sourcePoint" />
+            <mxPoint x="-1620" y="6950" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-32" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-31" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="解决" vertex="1">
@@ -1747,20 +1747,20 @@
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-33" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-14" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=10;exitPerimeter=0;dashed=1;" target="cIN32ZYuQzmDH5V3VIjX-29" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-350" y="650" as="sourcePoint" />
-            <mxPoint x="-350" y="720" as="targetPoint" />
+            <mxPoint x="-1610" y="7090" as="sourcePoint" />
+            <mxPoint x="-1610" y="7160" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-34" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-33" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="问题" vertex="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-35" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;" value="取巧的话，就是合并共享变量：i=2;j=a; → ij=2a; 如此合并操作就可以了&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(102, 102, 0), rgb(162, 162, 74));&quot;&gt;AtomicReference&lt;/span&gt;类确实可以保证单个引用对象的原子性，意味着可以使用AtomicReference类的compareAndSet方法来安全地比较和设置该引用。然而，它并不能直接保证多个非原子变量之间的原子性操作。&lt;/div&gt;&lt;div&gt;如果想对多个非原子变量进行原子性操作，可以考虑使用Atomic Reference类的一个变种，如AtomicReferenceArray或AtomicStampedReference。这些类提供了更高级别的原子操作，可以同事处理多个变量。&lt;/div&gt;&lt;div&gt;AtomicReferenceArray是一个数组的原子引用，它提供了compareAndSet方法来比较和设置数组中的元素。可以将多个变量存储在一个数组中，并使用AtomicReferenceArray来保证对这些变量的原子性操作。&lt;/div&gt;" vertex="1">
-          <mxGeometry height="210" width="500" x="-40" y="740" as="geometry" />
+          <mxGeometry height="210" width="500" x="-1300" y="7180" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-37" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-29" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="cIN32ZYuQzmDH5V3VIjX-35" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="220" y="650" as="sourcePoint" />
-            <mxPoint x="220" y="720" as="targetPoint" />
+            <mxPoint x="-1040" y="7090" as="sourcePoint" />
+            <mxPoint x="-1040" y="7160" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-38" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-37" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="解决" vertex="1">
@@ -1768,13 +1768,13 @@
         </mxCell>
         <UserObject label="&lt;div style=&quot;background-color:#1e1f22;color:#bcbec4&quot;&gt;&lt;pre style=&quot;font-family:&#39;JetBrains Mono&#39;,monospace;font-size:9.8pt;&quot;&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;package &lt;/span&gt;com;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;import &lt;/span&gt;java.util.concurrent.atomic.AtomicReferenceArray;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;public class &lt;/span&gt;AtomicReferenceArrayExample {&lt;br&gt;    &lt;span style=&quot;color:#cf8e6d;&quot;&gt;public static void &lt;/span&gt;&lt;span style=&quot;color:#56a8f5;&quot;&gt;main&lt;/span&gt;(String[] args) {&lt;br&gt;&lt;br&gt;        AtomicReferenceArray&amp;lt;Integer&amp;gt; atomicArray = &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;AtomicReferenceArray&amp;lt;&amp;gt;(&lt;span style=&quot;color:#2aacb8;&quot;&gt;3&lt;/span&gt;);&lt;br&gt;        atomicArray.set(&lt;span style=&quot;color:#2aacb8;&quot;&gt;0&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;);&lt;br&gt;        atomicArray.set(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;);&lt;br&gt;        atomicArray.set(&lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;3&lt;/span&gt;);&lt;br&gt;        &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;try &lt;/span&gt;{&lt;br&gt;                Thread.&lt;span style=&quot;font-style:italic;&quot;&gt;sleep&lt;/span&gt;(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1000&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;catch &lt;/span&gt;(InterruptedException e) {&lt;br&gt;                &lt;span style=&quot;color:#cf8e6d;&quot;&gt;throw new &lt;/span&gt;RuntimeException(e);&lt;br&gt;            }&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;boolean &lt;/span&gt;success = &lt;span style=&quot;color:#c77dbb;&quot;&gt;atomicArray&lt;/span&gt;.compareAndSet(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;4&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;if &lt;/span&gt;(success) {&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;成功将数组中的元素从&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2 &lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;更改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 4&quot;&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;else &lt;/span&gt;{&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变量没有改变，仍然为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2&quot;&lt;/span&gt;);&lt;br&gt;            }&lt;br&gt;        }, &lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;1&quot;&lt;/span&gt;).start();&lt;br&gt;        &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;boolean &lt;/span&gt;success = &lt;span style=&quot;color:#c77dbb;&quot;&gt;atomicArray&lt;/span&gt;.compareAndSet(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;10&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;if &lt;/span&gt;(success) {&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;成功将数组中的元素从&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2 &lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;更改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 10&quot;&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;else &lt;/span&gt;{&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变量没有改变，仍然为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2&quot;&lt;/span&gt;);&lt;br&gt;            }&lt;br&gt;        }, &lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;2&quot;&lt;/span&gt;).start();&lt;br&gt;        &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;boolean &lt;/span&gt;success = &lt;span style=&quot;color:#c77dbb;&quot;&gt;atomicArray&lt;/span&gt;.compareAndSet(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;30&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;if &lt;/span&gt;(success) {&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;成功将数组中的元素从&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2 &lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;更改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 30&quot;&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;else &lt;/span&gt;{&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变量没有改变，仍然为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2&quot;&lt;/span&gt;);&lt;br&gt;            }&lt;br&gt;        }, &lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;3&quot;&lt;/span&gt;).start();&lt;br&gt;&lt;br&gt;&lt;br&gt;    }&lt;br&gt;}&lt;br&gt;&lt;/pre&gt;&lt;/div&gt;" link="&lt;div style=&quot;background-color:#1e1f22;color:#bcbec4&quot;&gt;&lt;pre style=&quot;font-family:&#39;JetBrains Mono&#39;,monospace;font-size:9.8pt;&quot;&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;package &lt;/span&gt;com;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;import &lt;/span&gt;java.util.concurrent.atomic.AtomicReferenceArray;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;public class &lt;/span&gt;AtomicReferenceArrayExample {&lt;br&gt;    &lt;span style=&quot;color:#cf8e6d;&quot;&gt;public static void &lt;/span&gt;&lt;span style=&quot;color:#56a8f5;&quot;&gt;main&lt;/span&gt;(String[] args) {&lt;br&gt;&lt;br&gt;        AtomicReferenceArray&amp;lt;Integer&amp;gt; atomicArray = &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;AtomicReferenceArray&amp;lt;&amp;gt;(&lt;span style=&quot;color:#2aacb8;&quot;&gt;3&lt;/span&gt;);&lt;br&gt;        atomicArray.set(&lt;span style=&quot;color:#2aacb8;&quot;&gt;0&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;);&lt;br&gt;        atomicArray.set(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;);&lt;br&gt;        atomicArray.set(&lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;3&lt;/span&gt;);&lt;br&gt;        &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;try &lt;/span&gt;{&lt;br&gt;                Thread.&lt;span style=&quot;font-style:italic;&quot;&gt;sleep&lt;/span&gt;(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1000&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;catch &lt;/span&gt;(InterruptedException e) {&lt;br&gt;                &lt;span style=&quot;color:#cf8e6d;&quot;&gt;throw new &lt;/span&gt;RuntimeException(e);&lt;br&gt;            }&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;boolean &lt;/span&gt;success = &lt;span style=&quot;color:#c77dbb;&quot;&gt;atomicArray&lt;/span&gt;.compareAndSet(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;4&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;if &lt;/span&gt;(success) {&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;成功将数组中的元素从&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2 &lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;更改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 4&quot;&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;else &lt;/span&gt;{&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变量没有改变，仍然为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2&quot;&lt;/span&gt;);&lt;br&gt;            }&lt;br&gt;        }, &lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;1&quot;&lt;/span&gt;).start();&lt;br&gt;        &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;boolean &lt;/span&gt;success = &lt;span style=&quot;color:#c77dbb;&quot;&gt;atomicArray&lt;/span&gt;.compareAndSet(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;10&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;if &lt;/span&gt;(success) {&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;成功将数组中的元素从&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2 &lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;更改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 10&quot;&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;else &lt;/span&gt;{&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变量没有改变，仍然为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2&quot;&lt;/span&gt;);&lt;br&gt;            }&lt;br&gt;        }, &lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;2&quot;&lt;/span&gt;).start();&lt;br&gt;        &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;boolean &lt;/span&gt;success = &lt;span style=&quot;color:#c77dbb;&quot;&gt;atomicArray&lt;/span&gt;.compareAndSet(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;2&lt;/span&gt;, &lt;span style=&quot;color:#2aacb8;&quot;&gt;30&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;if &lt;/span&gt;(success) {&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;成功将数组中的元素从&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2 &lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;更改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 30&quot;&lt;/span&gt;);&lt;br&gt;            } &lt;span style=&quot;color:#cf8e6d;&quot;&gt;else &lt;/span&gt;{&lt;br&gt;                System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变量没有改变，仍然为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt; 2&quot;&lt;/span&gt;);&lt;br&gt;            }&lt;br&gt;        }, &lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;3&quot;&lt;/span&gt;).start();&lt;br&gt;&lt;br&gt;&lt;br&gt;    }&lt;br&gt;}&lt;br&gt;&lt;/pre&gt;&lt;/div&gt;" id="cIN32ZYuQzmDH5V3VIjX-39">
           <mxCell parent="1" style="text;whiteSpace=wrap;html=1;" vertex="1">
-            <mxGeometry height="707" width="580" x="580" y="500" as="geometry" />
+            <mxGeometry height="707" width="580" x="-680" y="6940" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-41" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-35" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=10;exitPerimeter=0;" target="cIN32ZYuQzmDH5V3VIjX-39" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="240" y="1200" as="sourcePoint" />
-            <mxPoint x="290" y="1150" as="targetPoint" />
+            <mxPoint x="-1020" y="7640" as="sourcePoint" />
+            <mxPoint x="-970" y="7590" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-43" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="体现" vertex="1">
@@ -1783,31 +1783,31 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-44" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;" value="类似地，AtomicStampedReference类提供了一个带版本号的原子引用，它允许在单个操作中同时读取和更新引用和一个版本号。这对于需要实现更复杂的原子性条件更新的场景非常有用。&lt;div&gt;总之，要保证多个变量之间的原子性操作，需要选择适当的原子引用类来适应需求。对于简单的引用比较和设置操作，可以使用AtomicReference。对于多个变量原子性操作，可以考虑AtomicReferenceArray或AtomicStampedReference等更高级别的原子引用。&lt;/div&gt;" vertex="1">
-          <mxGeometry height="210" width="500" x="-40" y="1050" as="geometry" />
+          <mxGeometry height="210" width="500" x="-1300" y="7490" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-46" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-35" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="cIN32ZYuQzmDH5V3VIjX-44" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="270" y="985" as="sourcePoint" />
-            <mxPoint x="270" y="1055" as="targetPoint" />
+            <mxPoint x="-990" y="7425" as="sourcePoint" />
+            <mxPoint x="-990" y="7495" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-47" connectable="0" parent="cIN32ZYuQzmDH5V3VIjX-46" style="edgeLabel;resizable=0;html=1;inheritText=1;;align=center;verticalAlign=middle;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="补充" vertex="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-48" parent="1" style="dashed=1;rounded=1;absoluteArcSize=1;arcSize=20;html=1;verticalAlign=top;align=left;spacingTop=5;spacingLeft=10;whiteSpace=wrap;roundedPerimeter=1;" value="初始值：V = A&lt;div&gt;T1：读取V=A，准备CAS；此时时间片被抢走，暂停&lt;/div&gt;&lt;div&gt;T2：把V从A→B，再把V从B→A&lt;/div&gt;&lt;div&gt;T1：恢复，发现V==A，CAS成功，T1感知不到中间发生过变化&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="365" x="-7.5" y="80" as="geometry" />
+          <mxGeometry height="100" width="365" x="-1267.5" y="6520" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-51" edge="1" parent="1" source="cIN32ZYuQzmDH5V3VIjX-12" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cIN32ZYuQzmDH5V3VIjX-48" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-30" y="210" as="sourcePoint" />
-            <mxPoint x="20" y="160" as="targetPoint" />
+            <mxPoint x="-1290" y="6650" as="sourcePoint" />
+            <mxPoint x="-1240" y="6600" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-52" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="优化&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;限制自旋次数、退化为重量级锁（JDK偏向锁/轻量级锁里的自适应自旋）&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="400" x="-1050" y="710" as="geometry" />
+          <mxGeometry height="110" width="400" x="-2310" y="7150" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-55" parent="1" style="shape=table;tableRender=collapsed;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=16;fontStyle=1" value="CAS Vs Synchronized" vertex="1">
-          <mxGeometry height="380" width="630" x="-1240" y="225" as="geometry" />
+          <mxGeometry height="380" width="630" x="-2500" y="6665" as="geometry" />
         </mxCell>
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-56" parent="cIN32ZYuQzmDH5V3VIjX-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
           <mxGeometry height="70" width="630" y="30" as="geometry" />
@@ -2337,221 +2337,245 @@
           <mxGeometry height="40" width="120" x="1090" y="-1190" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-120" parent="1" style="shape=note;size=15;spacingLeft=5;html=1;overflow=fill;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;可见性问题&lt;/font&gt;&lt;font&gt;（Visibility Problem）&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;定义：一个线程堆共享变量的修改、另一个线程不能立刻看到。&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;原因：现代计算机为了提升性能，采用了多级缓存架构：&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;1、CPU有自己的缓存（L1、L2、L3）&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;2、线程操作的是CPU缓存中的副本，而不是直接操作主内存&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;3、缓存刷新到主内存的时间不确定&lt;br&gt;&lt;/b&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="210" width="280" x="-1870" y="-360" as="geometry" />
+          <mxGeometry height="210" width="280" x="-2840" y="1840" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-121" parent="1" style="shape=rect;fontStyle=1;html=1;whiteSpace=wrap;align=center;" value="并发编程的三大核心问题" vertex="1">
-          <mxGeometry height="40" width="200" x="-2080" y="-110" as="geometry" />
+          <mxGeometry height="40" width="200" x="-3050" y="2090" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-122" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-120" style="rounded=0;endArrow=none;dashed=1;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="7GaPtW8ktusUBEvUIye9-121" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-1820" y="-90" as="targetPoint" />
+            <mxPoint x="-2790" y="2110" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-124" parent="1" style="shape=note;size=15;spacingLeft=5;html=1;overflow=fill;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;原子性问题&lt;/font&gt;&lt;font&gt;（Atomicity Problem）&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;定义：一个或多个操作，要么全部执行成功，要么全部不执行，不回出现执行到一半的情况。&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;原因：&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;1、Java中的基本操作（如i++）在底层是多个步骤&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;2、线程切换可能发成在这些步骤之间&lt;/b&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="210" width="280" x="-1530" y="-360" as="geometry" />
+          <mxGeometry height="210" width="280" x="-2500" y="1840" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-127" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-120" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.002;exitY=0.499;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="7GaPtW8ktusUBEvUIye9-124" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-1530" y="-360" as="sourcePoint" />
-            <mxPoint x="-1480" y="-410" as="targetPoint" />
+            <mxPoint x="-2500" y="1840" as="sourcePoint" />
+            <mxPoint x="-2450" y="1790" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-128" parent="1" style="shape=note;size=15;spacingLeft=5;html=1;overflow=fill;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;有序性问题&lt;/font&gt;&lt;font&gt;（Ordering Problem）&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;定义：程序执行的顺序与编码写的顺序不一致。&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;b&gt;原因：&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;1、编译器优化：编译器可能重排指令&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;2、CPU指令重排：CPU为了性能可能重排指令&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:10px;margin-left:10px;text-align:left;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;3、内存系统重排：内存系统可能重排读写操作&lt;br&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="210" width="280" x="-1180" y="-360" as="geometry" />
+          <mxGeometry height="210" width="280" x="-2150" y="1840" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-130" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-124" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.001;exitY=0.503;exitDx=0;exitDy=0;exitPerimeter=0;" target="7GaPtW8ktusUBEvUIye9-128" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-1240" y="-230" as="sourcePoint" />
-            <mxPoint x="-1190" y="-280" as="targetPoint" />
+            <mxPoint x="-2210" y="1970" as="sourcePoint" />
+            <mxPoint x="-2160" y="1920" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-142" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-131" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="7GaPtW8ktusUBEvUIye9-137">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-131" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="主内存" vertex="1">
-          <mxGeometry height="60" width="120" x="-3070" y="-1520" as="geometry" />
+          <mxGeometry height="60" width="120" x="-3180" y="470" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-143" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-132" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="7GaPtW8ktusUBEvUIye9-138">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-132" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="CPU1缓存" vertex="1">
-          <mxGeometry height="60" width="120" x="-2860" y="-1520" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2970" y="470" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-144" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="7GaPtW8ktusUBEvUIye9-139">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-133" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="CPU2缓存" vertex="1">
-          <mxGeometry height="60" width="120" x="-2650" y="-1520" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2760" y="470" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-145" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-134" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="7GaPtW8ktusUBEvUIye9-140">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-134" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="线程1（CPU1）" vertex="1">
-          <mxGeometry height="60" width="120" x="-2440" y="-1520" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2550" y="470" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-146" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-135" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="7GaPtW8ktusUBEvUIye9-141">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-135" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="线程2（CPU2）" vertex="1">
-          <mxGeometry height="60" width="120" x="-2230" y="-1520" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2340" y="470" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-137" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="主内存" vertex="1">
-          <mxGeometry height="60" width="120" x="-3070" y="-670" as="geometry" />
+          <mxGeometry height="60" width="120" x="-3180" y="1320" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-138" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="CPU1缓存" vertex="1">
-          <mxGeometry height="60" width="120" x="-2860" y="-670" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2970" y="1320" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-139" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="CPU2缓存" vertex="1">
-          <mxGeometry height="60" width="120" x="-2650" y="-670" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2760" y="1320" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-140" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="线程1（CPU1）" vertex="1">
-          <mxGeometry height="60" width="120" x="-2440" y="-670" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2550" y="1320" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-141" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="线程2（CPU2）" vertex="1">
-          <mxGeometry height="60" width="120" x="-2230" y="-670" as="geometry" />
+          <mxGeometry height="60" width="120" x="-2340" y="1320" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e3c800;strokeColor=#B09500;fontColor=#000000;" value="初始状态：flag = false" vertex="1">
-          <mxGeometry height="30" width="470" x="-3035" y="-1440" as="geometry" />
+          <mxGeometry height="30" width="470" x="-3145" y="550" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-148" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2380" y="-1370" as="sourcePoint" />
-            <mxPoint x="-2800" y="-1370" as="targetPoint" />
+            <mxPoint x="-2490" y="620" as="sourcePoint" />
+            <mxPoint x="-2910" y="620" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-149" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="1、读取flag（false）" vertex="1">
-          <mxGeometry height="30" width="130" x="-2650" y="-1400" as="geometry" />
+          <mxGeometry height="30" width="130" x="-2760" y="590" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-150" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;endFill=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2380" y="-1330" as="sourcePoint" />
-            <mxPoint x="-2800" y="-1330" as="targetPoint" />
+            <mxPoint x="-2490" y="660" as="sourcePoint" />
+            <mxPoint x="-2910" y="660" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-153" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="返回false" vertex="1">
-          <mxGeometry height="30" width="70" x="-2620" y="-1360" as="geometry" />
+          <mxGeometry height="30" width="70" x="-2730" y="630" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-154" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2380" y="-1290" as="sourcePoint" />
-            <mxPoint x="-2800" y="-1290" as="targetPoint" />
+            <mxPoint x="-2490" y="700" as="sourcePoint" />
+            <mxPoint x="-2910" y="700" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-157" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="2、修改 flag = true" vertex="1">
-          <mxGeometry height="30" width="120" x="-2645" y="-1320" as="geometry" />
+          <mxGeometry height="30" width="120" x="-2755" y="670" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-158" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.2992" as="geometry">
             <Array as="points">
-              <mxPoint x="-2749" y="-1240" />
-              <mxPoint x="-2759" y="-1210" />
+              <mxPoint x="-2859" y="750" />
+              <mxPoint x="-2869" y="780" />
             </Array>
-            <mxPoint x="-2799" y="-1240" as="sourcePoint" />
-            <mxPoint x="-2799" y="-1210" as="targetPoint" />
+            <mxPoint x="-2909" y="750" as="sourcePoint" />
+            <mxPoint x="-2909" y="780" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-159" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="写入缓存（未立即刷回内存）" vertex="1">
-          <mxGeometry height="30" width="180" x="-2877" y="-1270" as="geometry" />
+          <mxGeometry height="30" width="180" x="-2987" y="720" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-160" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2170" y="-1160" as="sourcePoint" />
-            <mxPoint x="-2590" y="-1160" as="targetPoint" />
+            <mxPoint x="-2280" y="830" as="sourcePoint" />
+            <mxPoint x="-2700" y="830" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-161" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="3、读取 flag" vertex="1">
-          <mxGeometry height="30" width="90" x="-2425" y="-1190" as="geometry" />
+          <mxGeometry height="30" width="90" x="-2535" y="800" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-162" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="此时内存可见性问题发生" vertex="1">
-          <mxGeometry height="30" width="230" x="-2495" y="-1220" as="geometry" />
+          <mxGeometry height="30" width="230" x="-2605" y="770" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-163" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2590" y="-1130" as="sourcePoint" />
-            <mxPoint x="-3010" y="-1130" as="targetPoint" />
+            <mxPoint x="-2700" y="860" as="sourcePoint" />
+            <mxPoint x="-3120" y="860" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-164" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="从内存读取（仍是false）" vertex="1">
-          <mxGeometry height="30" width="160" x="-2895" y="-1160" as="geometry" />
+          <mxGeometry height="30" width="160" x="-3005" y="830" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-165" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;endFill=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2590" y="-1100" as="sourcePoint" />
-            <mxPoint x="-3010" y="-1100" as="targetPoint" />
+            <mxPoint x="-2700" y="890" as="sourcePoint" />
+            <mxPoint x="-3120" y="890" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-166" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="返回false" vertex="1">
-          <mxGeometry height="30" width="70" x="-2850" y="-1130" as="geometry" />
+          <mxGeometry height="30" width="70" x="-2960" y="860" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-167" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;endFill=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2170" y="-1060" as="sourcePoint" />
-            <mxPoint x="-2590" y="-1060" as="targetPoint" />
+            <mxPoint x="-2280" y="930" as="sourcePoint" />
+            <mxPoint x="-2700" y="930" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-168" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="返回false" vertex="1">
-          <mxGeometry height="30" width="70" x="-2415" y="-1090" as="geometry" />
+          <mxGeometry height="30" width="70" x="-2525" y="900" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-169" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="线程2看不到线程1的修改" vertex="1">
-          <mxGeometry height="30" width="230" x="-2390" y="-1120" as="geometry" />
+          <mxGeometry height="30" width="230" x="-2500" y="870" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-171" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=none;startFill=0;endFill=1;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2800" y="-950" as="sourcePoint" />
-            <mxPoint x="-3010" y="-950" as="targetPoint" />
+            <mxPoint x="-2910" y="1040" as="sourcePoint" />
+            <mxPoint x="-3120" y="1040" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-172" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="4、最终刷回内存" vertex="1">
-          <mxGeometry height="30" width="110" x="-2955" y="-980" as="geometry" />
+          <mxGeometry height="30" width="110" x="-3065" y="1010" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-173" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;endFill=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2590" y="-910" as="sourcePoint" />
-            <mxPoint x="-3010" y="-910" as="targetPoint" />
+            <mxPoint x="-2700" y="1080" as="sourcePoint" />
+            <mxPoint x="-3120" y="1080" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-174" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="5、缓存失效通知" vertex="1">
-          <mxGeometry height="30" width="110" x="-2870" y="-940" as="geometry" />
+          <mxGeometry height="30" width="110" x="-2980" y="1050" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-175" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2170" y="-850" as="sourcePoint" />
-            <mxPoint x="-2590" y="-850" as="targetPoint" />
+            <mxPoint x="-2280" y="1140" as="sourcePoint" />
+            <mxPoint x="-2700" y="1140" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-176" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="6、再次读取flag" vertex="1">
-          <mxGeometry height="30" width="110" x="-2440" y="-880" as="geometry" />
+          <mxGeometry height="30" width="110" x="-2550" y="1110" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-177" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2590" y="-810" as="sourcePoint" />
-            <mxPoint x="-3010" y="-810" as="targetPoint" />
+            <mxPoint x="-2700" y="1180" as="sourcePoint" />
+            <mxPoint x="-3120" y="1180" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-178" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="重新从内存读取" vertex="1">
-          <mxGeometry height="30" width="110" x="-2870" y="-840" as="geometry" />
+          <mxGeometry height="30" width="110" x="-2980" y="1150" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-179" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;endFill=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2590" y="-760" as="sourcePoint" />
-            <mxPoint x="-3010" y="-760" as="targetPoint" />
+            <mxPoint x="-2700" y="1230" as="sourcePoint" />
+            <mxPoint x="-3120" y="1230" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-180" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="返回true" vertex="1">
-          <mxGeometry height="30" width="70" x="-2850" y="-792" as="geometry" />
+          <mxGeometry height="30" width="70" x="-2960" y="1198" as="geometry" />
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-182" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;endFill=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-2170" y="-730" as="sourcePoint" />
-            <mxPoint x="-2590" y="-730" as="targetPoint" />
+            <mxPoint x="-2280" y="1260" as="sourcePoint" />
+            <mxPoint x="-2700" y="1260" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-183" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="返回true" vertex="1">
-          <mxGeometry height="30" width="70" x="-2420" y="-762" as="geometry" />
+          <mxGeometry height="30" width="70" x="-2530" y="1228" as="geometry" />
+        </mxCell>
+        <mxCell id="ZKSqcAis2YRlh8GUEWvV-5" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-186" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZKSqcAis2YRlh8GUEWvV-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZKSqcAis2YRlh8GUEWvV-6" connectable="0" parent="ZKSqcAis2YRlh8GUEWvV-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="代码体现" vertex="1">
+          <mxGeometry relative="1" x="0.0095" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="7GaPtW8ktusUBEvUIye9-186" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;dashed=1;dashPattern=1 4;fillColor=none;strokeColor=none;gradientColor=none;" value="&lt;font style=&quot;font-size: 26px;&quot;&gt;&lt;b&gt;可见性问题&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="1080" x="-3140" y="-1620" as="geometry" />
+          <mxGeometry height="60" width="1080" x="-3250" y="370" as="geometry" />
         </mxCell>
+        <mxCell id="ZKSqcAis2YRlh8GUEWvV-2" edge="1" parent="1" source="7GaPtW8ktusUBEvUIye9-120" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=-7.5;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="7GaPtW8ktusUBEvUIye9-185" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-2740" y="1650" as="sourcePoint" />
+            <mxPoint x="-2690" y="1600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZKSqcAis2YRlh8GUEWvV-3" connectable="0" parent="ZKSqcAis2YRlh8GUEWvV-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="可见性问题" vertex="1">
+          <mxGeometry relative="1" x="-0.0003" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;background-color:#1e1f22;color:#bcbec4&quot;&gt;&lt;pre style=&quot;font-family:&#39;JetBrains Mono&#39;,monospace;font-size:9.8pt;&quot;&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;package &lt;/span&gt;com;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;public class &lt;/span&gt;VisibilityProblem {&lt;br&gt;    &lt;span style=&quot;color:#cf8e6d;&quot;&gt;private static boolean &lt;/span&gt;&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;flag &lt;/span&gt;= &lt;span style=&quot;color:#cf8e6d;&quot;&gt;true&lt;/span&gt;;&lt;br&gt;&lt;br&gt;    &lt;span style=&quot;color:#cf8e6d;&quot;&gt;public static void &lt;/span&gt;&lt;span style=&quot;color:#56a8f5;&quot;&gt;main&lt;/span&gt;(String[] args) &lt;span style=&quot;color:#cf8e6d;&quot;&gt;throws &lt;/span&gt;InterruptedException {&lt;br&gt;        Thread t1 = &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;开始执行&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;while &lt;/span&gt;(&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;flag&lt;/span&gt;) {&lt;br&gt;                &lt;span style=&quot;color:#7a7e85;&quot;&gt;// &lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;空循环，等待&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;flag&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变为&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;false&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;            &lt;/span&gt;}&lt;br&gt;            System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;结束&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;);&lt;br&gt;        });&lt;br&gt;&lt;br&gt;        Thread t2 = &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;try &lt;/span&gt;{&lt;br&gt;                Thread.&lt;span style=&quot;font-style:italic;&quot;&gt;sleep&lt;/span&gt;(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1000&lt;/span&gt;); &lt;span style=&quot;color:#7a7e85;&quot;&gt;// &lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;等待&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;秒&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;            &lt;/span&gt;} &lt;span style=&quot;color:#cf8e6d;&quot;&gt;catch &lt;/span&gt;(InterruptedException e) {&lt;br&gt;                e.printStackTrace();&lt;br&gt;            }&lt;br&gt;            &lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;flag &lt;/span&gt;= &lt;span style=&quot;color:#cf8e6d;&quot;&gt;false&lt;/span&gt;; &lt;span style=&quot;color:#7a7e85;&quot;&gt;// &lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;修改共享变量&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;            &lt;/span&gt;System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;2&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;将&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;flag&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;false&quot;&lt;/span&gt;);&lt;br&gt;        });&lt;br&gt;&lt;br&gt;        t1.start();&lt;br&gt;        t2.start();&lt;br&gt;&lt;br&gt;        t1.join();&lt;br&gt;        t2.join();&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt;&lt;/div&gt;" link="&lt;div style=&quot;background-color:#1e1f22;color:#bcbec4&quot;&gt;&lt;pre style=&quot;font-family:&#39;JetBrains Mono&#39;,monospace;font-size:9.8pt;&quot;&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;package &lt;/span&gt;com;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color:#cf8e6d;&quot;&gt;public class &lt;/span&gt;VisibilityProblem {&lt;br&gt;    &lt;span style=&quot;color:#cf8e6d;&quot;&gt;private static boolean &lt;/span&gt;&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;flag &lt;/span&gt;= &lt;span style=&quot;color:#cf8e6d;&quot;&gt;true&lt;/span&gt;;&lt;br&gt;&lt;br&gt;    &lt;span style=&quot;color:#cf8e6d;&quot;&gt;public static void &lt;/span&gt;&lt;span style=&quot;color:#56a8f5;&quot;&gt;main&lt;/span&gt;(String[] args) &lt;span style=&quot;color:#cf8e6d;&quot;&gt;throws &lt;/span&gt;InterruptedException {&lt;br&gt;        Thread t1 = &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;开始执行&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;);&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;while &lt;/span&gt;(&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;flag&lt;/span&gt;) {&lt;br&gt;                &lt;span style=&quot;color:#7a7e85;&quot;&gt;// &lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;空循环，等待&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;flag&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;变为&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;false&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;            &lt;/span&gt;}&lt;br&gt;            System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;结束&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;);&lt;br&gt;        });&lt;br&gt;&lt;br&gt;        Thread t2 = &lt;span style=&quot;color:#cf8e6d;&quot;&gt;new &lt;/span&gt;Thread(() -&amp;gt; {&lt;br&gt;            &lt;span style=&quot;color:#cf8e6d;&quot;&gt;try &lt;/span&gt;{&lt;br&gt;                Thread.&lt;span style=&quot;font-style:italic;&quot;&gt;sleep&lt;/span&gt;(&lt;span style=&quot;color:#2aacb8;&quot;&gt;1000&lt;/span&gt;); &lt;span style=&quot;color:#7a7e85;&quot;&gt;// &lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;等待&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;秒&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;            &lt;/span&gt;} &lt;span style=&quot;color:#cf8e6d;&quot;&gt;catch &lt;/span&gt;(InterruptedException e) {&lt;br&gt;                e.printStackTrace();&lt;br&gt;            }&lt;br&gt;            &lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;flag &lt;/span&gt;= &lt;span style=&quot;color:#cf8e6d;&quot;&gt;false&lt;/span&gt;; &lt;span style=&quot;color:#7a7e85;&quot;&gt;// &lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;修改共享变量&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;color:#7a7e85;font-family:&#39;宋体&#39;,monospace;&quot;&gt;            &lt;/span&gt;System.&lt;span style=&quot;color:#c77dbb;font-style:italic;&quot;&gt;out&lt;/span&gt;.println(&lt;span style=&quot;color:#6aab73;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;线程&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;2&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;将&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;flag&lt;/span&gt;&lt;span style=&quot;color:#6aab73;font-family:&#39;宋体&#39;,monospace;&quot;&gt;改为&lt;/span&gt;&lt;span style=&quot;color:#6aab73;&quot;&gt;false&quot;&lt;/span&gt;);&lt;br&gt;        });&lt;br&gt;&lt;br&gt;        t1.start();&lt;br&gt;        t2.start();&lt;br&gt;&lt;br&gt;        t1.join();&lt;br&gt;        t2.join();&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt;&lt;/div&gt;" id="ZKSqcAis2YRlh8GUEWvV-4">
+          <mxCell parent="1" style="text;whiteSpace=wrap;html=1;" vertex="1">
+            <mxGeometry height="510" width="510" x="-2965" y="-210" as="geometry" />
+          </mxCell>
+        </UserObject>
       </root>
     </mxGraphModel>
   </diagram>
