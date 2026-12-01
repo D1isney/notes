@@ -3049,6 +3049,99 @@
         <mxCell id="cIN32ZYuQzmDH5V3VIjX-52" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="优化&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;限制自旋次数、退化为重量级锁（JDK偏向锁/轻量级锁里的自适应自旋）&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="110" width="400" x="-1250" y="-510" as="geometry" />
         </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-55" parent="1" style="shape=table;tableRender=collapsed;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=16;fontStyle=1" value="CAS Vs Synchronized" vertex="1">
+          <mxGeometry height="380" width="630" x="-1590" y="-1123.5" as="geometry" />
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-56" parent="cIN32ZYuQzmDH5V3VIjX-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="70" width="630" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-57" parent="cIN32ZYuQzmDH5V3VIjX-56" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="" vertex="1">
+          <mxGeometry height="70" width="170" as="geometry">
+            <mxRectangle height="70" width="170" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-58" parent="cIN32ZYuQzmDH5V3VIjX-56" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="CAS（乐观锁）" vertex="1">
+          <mxGeometry height="70" width="220" x="170" as="geometry">
+            <mxRectangle height="70" width="220" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-59" parent="cIN32ZYuQzmDH5V3VIjX-56" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=14;" value="Synchronized（悲观锁）" vertex="1">
+          <mxGeometry height="70" width="240" x="390" as="geometry">
+            <mxRectangle height="70" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-60" parent="cIN32ZYuQzmDH5V3VIjX-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="70" width="630" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-61" parent="cIN32ZYuQzmDH5V3VIjX-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="锁思想" vertex="1">
+          <mxGeometry height="70" width="170" as="geometry">
+            <mxRectangle height="70" width="170" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-62" parent="cIN32ZYuQzmDH5V3VIjX-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="不加锁，假设冲突少，失败重试" vertex="1">
+          <mxGeometry height="70" width="220" x="170" as="geometry">
+            <mxRectangle height="70" width="220" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-63" parent="cIN32ZYuQzmDH5V3VIjX-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="认为会冲突，直接锁住" vertex="1">
+          <mxGeometry height="70" width="240" x="390" as="geometry">
+            <mxRectangle height="70" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-64" parent="cIN32ZYuQzmDH5V3VIjX-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="70" width="630" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-65" parent="cIN32ZYuQzmDH5V3VIjX-64" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="底层" vertex="1">
+          <mxGeometry height="70" width="170" as="geometry">
+            <mxRectangle height="70" width="170" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-66" parent="cIN32ZYuQzmDH5V3VIjX-64" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="CPU原子指令" vertex="1">
+          <mxGeometry height="70" width="220" x="170" as="geometry">
+            <mxRectangle height="70" width="220" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-67" parent="cIN32ZYuQzmDH5V3VIjX-64" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="OS互斥锁（JDK6后有偏向/轻量锁，底层也用到CAS）" vertex="1">
+          <mxGeometry height="70" width="240" x="390" as="geometry">
+            <mxRectangle height="70" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-87" parent="cIN32ZYuQzmDH5V3VIjX-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="70" width="630" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-88" parent="cIN32ZYuQzmDH5V3VIjX-87" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="开销" vertex="1">
+          <mxGeometry height="70" width="170" as="geometry">
+            <mxRectangle height="70" width="170" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-89" parent="cIN32ZYuQzmDH5V3VIjX-87" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="无内核态切换；自旋高时CPU高" vertex="1">
+          <mxGeometry height="70" width="220" x="170" as="geometry">
+            <mxRectangle height="70" width="220" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-90" parent="cIN32ZYuQzmDH5V3VIjX-87" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="竞争大时阻塞，线程挂起唤醒，开销大" vertex="1">
+          <mxGeometry height="70" width="240" x="390" as="geometry">
+            <mxRectangle height="70" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-92" parent="cIN32ZYuQzmDH5V3VIjX-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="70" width="630" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-93" parent="cIN32ZYuQzmDH5V3VIjX-92" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="使用场景" vertex="1">
+          <mxGeometry height="70" width="170" as="geometry">
+            <mxRectangle height="70" width="170" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-94" parent="cIN32ZYuQzmDH5V3VIjX-92" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="并发冲突少" vertex="1">
+          <mxGeometry height="70" width="220" x="170" as="geometry">
+            <mxRectangle height="70" width="220" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cIN32ZYuQzmDH5V3VIjX-95" parent="cIN32ZYuQzmDH5V3VIjX-92" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=12;" value="并发冲突激烈" vertex="1">
+          <mxGeometry height="70" width="240" x="390" as="geometry">
+            <mxRectangle height="70" width="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
