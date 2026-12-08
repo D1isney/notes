@@ -4428,7 +4428,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="v4Sp-duC8TqkNW1E25X6" name="Spring底层">
-    <mxGraphModel dx="2241" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2531" dy="936" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -5712,7 +5712,7 @@
         <mxCell id="f-x6n4VsiMMHkYlhTfG3-23" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;这是生命周期中最关键、步骤也最多的阶段。初始化阶段内部&lt;div&gt;又包含若干有序的子步骤，且被BeanPostProcessor的前置和后置处理所包裹。&lt;/div&gt;&lt;div&gt;&lt;b&gt;前置处理&lt;/b&gt;：真正的初始化逻辑开始钱，所有BeanPostProcessor的&lt;/div&gt;&lt;div&gt;postProcessBeforeInitialization方法会被调用。这给了开发者一个在Bean初始化之前接入的机会，可以检查或修改Bean。&lt;/div&gt;&lt;div&gt;&lt;b&gt;Aware接口回调&lt;/b&gt;：如果Bean实现了BeanNameAware、BeanFactoryAware、ApplicationContextAware等接口，容器会依次回调，把自身的名称、所在工厂或上下文等基础设施对象注入给Bean，让Bean能够感知自己所在的环境。&lt;/div&gt;&lt;div&gt;初始化方法执行：按固定顺序调用三类初始化回调：&lt;/div&gt;&lt;div&gt;1：@PostConstruct：标注了该注解的方法最先执行，这个Java标准注解，推荐优先使用。&lt;/div&gt;&lt;div&gt;2：InitializingBean的afterPropertiesSet()：如果Bean实现了Spring接口，接着调用此方法。&lt;/div&gt;&lt;div&gt;3：自定义init-method：最后执行配置中指定的自定义初始化方法。&lt;/div&gt;&lt;div&gt;&lt;b&gt;后置处理（AOP代理入口）&lt;/b&gt;：初始化方法执行完毕后，BeanPostProcessor的postProcessAfterInitialization方法被调用。这是AOP自动代理生效的地方--AbstractAutoProxyCreator等后置处理器会在此刻判断是否需要为当前Bean创建代理对象，如果需要，最终放入容器的是代理后的对象，而非原始对象。&lt;/div&gt;" vertex="1">
           <mxGeometry height="330" width="530" x="2895" y="690" as="geometry" />
         </mxCell>
-        <mxCell id="f-x6n4VsiMMHkYlhTfG3-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="初始化（Initialization）" vertex="1">
+        <mxCell id="f-x6n4VsiMMHkYlhTfG3-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="初始化（Initialization）" vertex="1">
           <mxGeometry height="50" width="260" x="2910" y="710" as="geometry" />
         </mxCell>
       </root>
