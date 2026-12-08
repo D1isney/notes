@@ -4428,10 +4428,13 @@
     </mxGraphModel>
   </diagram>
   <diagram id="v4Sp-duC8TqkNW1E25X6" name="Spring底层">
-    <mxGraphModel dx="2005" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2241" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="f-x6n4VsiMMHkYlhTfG3-19" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;这一步是生命周期的起点，容器根据BeanDefinition中的元数据，&lt;div&gt;通过反射调用构造器来创建Bean的原始实例。&lt;/div&gt;&lt;div&gt;此时得到的只是一个“空壳”对象，所有属性都还是默认值（如null或者0），依赖关系尚未简历。如果BeanDefinition指定工厂方法或Supplier，容器也会优先使用他们来创建对象。在构造方法实行时，依赖注入还没有发生，因此不要在构造器里调用依赖的Bean，否则容易触发空指针。&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="530" x="2895" y="220" as="geometry" />
+        </mxCell>
         <mxCell id="n_lWBwEh4aMhX241FwfZ-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
           <mxGeometry height="1250" width="1910" x="5" y="3080" as="geometry" />
         </mxCell>
@@ -5690,6 +5693,15 @@
         </mxCell>
         <mxCell id="YFpD4sTvN8i_hD2o8w4N-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="非主动传参，则把推断结果缓存到&lt;div&gt;BeanDefinition中&lt;/div&gt;" vertex="1">
           <mxGeometry height="67" width="270" x="1934" y="6931" as="geometry" />
+        </mxCell>
+        <mxCell id="f-x6n4VsiMMHkYlhTfG3-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="实例化（Instantiation）" vertex="1">
+          <mxGeometry height="50" width="260" x="2910" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="f-x6n4VsiMMHkYlhTfG3-20" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;对象创建出来后，容器开始处理依赖注入。他会解析Bean中&lt;div&gt;标注了@Autowired、@Value、@Resource等注解的字段或setter方法，从容器中查找匹配的Bean或值，并通过反射完成赋值。&lt;/div&gt;&lt;div&gt;这一步完成后，Bean才真正拥有了它运行所需的外部依赖。对于存在循环依赖的场景，Spring通过三级缓存机制，允许在属性填充阶段提前暴露对象的引用，从而揭开循环。&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="530" x="2895" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="f-x6n4VsiMMHkYlhTfG3-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="属性填充（Populate）" vertex="1">
+          <mxGeometry height="50" width="260" x="2910" y="480" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
