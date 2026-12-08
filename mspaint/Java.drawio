@@ -4428,7 +4428,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="v4Sp-duC8TqkNW1E25X6" name="Spring底层">
-    <mxGraphModel dx="3265" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2005" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4731,7 +4731,7 @@
         <mxCell id="rYor6dQyDbBEzoPhfL6M-3" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="bean定义，xml配置或注解配置会被解析为bean定义对象" vertex="1">
           <mxGeometry height="60" width="267" x="-297" y="520" as="geometry" />
         </mxCell>
-        <mxCell id="rYor6dQyDbBEzoPhfL6M-4" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="bean定义注册表，bean的骗子hi会被解析为beanDefinition，注册在这里" vertex="1">
+        <mxCell id="rYor6dQyDbBEzoPhfL6M-4" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="bean定义注册表，bean的配置会被解析为beanDefinition，注册在这里" vertex="1">
           <mxGeometry height="60" width="267" x="-297" y="630" as="geometry" />
         </mxCell>
         <mxCell id="rYor6dQyDbBEzoPhfL6M-7" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="bean定义读取器，解析配置文件或者注解，生成并注册BeanDefinition" vertex="1">
