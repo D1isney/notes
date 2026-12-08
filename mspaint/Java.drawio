@@ -4432,6 +4432,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="f-x6n4VsiMMHkYlhTfG3-22" edge="1" parent="1" source="f-x6n4VsiMMHkYlhTfG3-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="f-x6n4VsiMMHkYlhTfG3-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="f-x6n4VsiMMHkYlhTfG3-19" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;这一步是生命周期的起点，容器根据BeanDefinition中的元数据，&lt;div&gt;通过反射调用构造器来创建Bean的原始实例。&lt;/div&gt;&lt;div&gt;此时得到的只是一个“空壳”对象，所有属性都还是默认值（如null或者0），依赖关系尚未简历。如果BeanDefinition指定工厂方法或Supplier，容器也会优先使用他们来创建对象。在构造方法实行时，依赖注入还没有发生，因此不要在构造器里调用依赖的Bean，否则容易触发空指针。&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="170" width="530" x="2895" y="220" as="geometry" />
         </mxCell>
@@ -5700,7 +5703,7 @@
         <mxCell id="f-x6n4VsiMMHkYlhTfG3-20" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;对象创建出来后，容器开始处理依赖注入。他会解析Bean中&lt;div&gt;标注了@Autowired、@Value、@Resource等注解的字段或setter方法，从容器中查找匹配的Bean或值，并通过反射完成赋值。&lt;/div&gt;&lt;div&gt;这一步完成后，Bean才真正拥有了它运行所需的外部依赖。对于存在循环依赖的场景，Spring通过三级缓存机制，允许在属性填充阶段提前暴露对象的引用，从而揭开循环。&lt;/div&gt;" vertex="1">
           <mxGeometry height="170" width="530" x="2895" y="460" as="geometry" />
         </mxCell>
-        <mxCell id="f-x6n4VsiMMHkYlhTfG3-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="属性填充（Populate）" vertex="1">
+        <mxCell id="f-x6n4VsiMMHkYlhTfG3-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="属性填充（Populate）" vertex="1">
           <mxGeometry height="50" width="260" x="2910" y="480" as="geometry" />
         </mxCell>
       </root>
