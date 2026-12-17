@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36" pages="14">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36" pages="15">
   <diagram name="数据类型" id="REW89fZ5iF1RDSzX4Fyd">
     <mxGraphModel dx="2946" dy="1619" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -6897,6 +6897,85 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ONefzE1dW8a5vvkw2Pqy" name="Xjar原理">
+    <mxGraphModel dx="3265" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="olZkf7HEqnOJoKJtOPin-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="97.5" width="730" x="-135" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-3" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="原始Jar包" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-5" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-11" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="XJar加密工具" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-7" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Xjar.go&lt;div&gt;（内含硬编码密码的Go源码）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="320" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-9" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Go编译器" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-22" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="xjar.exe&lt;div&gt;（Windows启动器）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="335" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-23" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="760" />
+              <mxPoint x="230" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="加密后的Jar包" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-17" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="XJar自定义类加载器" vertex="1">
+          <mxGeometry height="60" width="140" x="-125" y="828.75" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-18" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="从stdin读取密钥" vertex="1">
+          <mxGeometry height="60" width="140" x="65" y="828.75" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-19" edge="1" parent="1" source="olZkf7HEqnOJoKJtOPin-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="olZkf7HEqnOJoKJtOPin-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="内存中解密class字节码" vertex="1">
+          <mxGeometry height="60" width="140" x="255" y="828.75" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="加载并运行原始程序" vertex="1">
+          <mxGeometry height="60" width="140" x="445" y="828.75" as="geometry" />
+        </mxCell>
+        <mxCell id="olZkf7HEqnOJoKJtOPin-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="JVM内部运行过程" vertex="1">
+          <mxGeometry height="30" width="140" x="-125" y="780" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
